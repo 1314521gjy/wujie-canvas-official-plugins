@@ -51,7 +51,10 @@
       "updatedAt": "2026-11-21T10:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-zimage-1.0.0.zip",
-      "sha256": "2819b4d03135b24a6d58fe50cf8e86b6935bddbd9b931f38c50b2e3d7f6eb6c7"
+      "sha256": "2819b4d03135b24a6d58fe50cf8e86b6935bddbd9b931f38c50b2e3d7f6eb6c7",
+      "resources": [
+        "zimage"
+      ]
     },
     {
       "id": "workflow-moss",
@@ -96,7 +99,12 @@
       "updatedAt": "2026-11-21T10:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-moss-1.0.0.zip",
-      "sha256": "8dad2bf95ac789084aa2585e9dd3a22b092a03cd9bf21f3c26e1f3df305c7d0a"
+      "sha256": "8dad2bf95ac789084aa2585e9dd3a22b092a03cd9bf21f3c26e1f3df305c7d0a",
+      "resources": [
+        "moss",
+        "tespeed_moss",
+        "kjnodes"
+      ]
     },
     {
       "id": "workflow-krea2",
@@ -141,7 +149,16 @@
       "updatedAt": "2026-11-21T10:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-krea2-1.0.0.zip",
-      "sha256": "839bb6ab8e39caade2ba395683af1efc4feb28f4e86cbee52f926873edfb4cf6"
+      "sha256": "839bb6ab8e39caade2ba395683af1efc4feb28f4e86cbee52f926873edfb4cf6",
+      "resources": [
+        "krea2",
+        "krea2-four-view",
+        "krea2_edit_node",
+        "OmniSR_X4_DIV2K",
+        "krea2_promptstyler_node",
+        "ultimate_sd_upscale_node",
+        "kjnodes"
+      ]
     },
     {
       "id": "workflow-qwen21",
@@ -187,7 +204,17 @@
       "updatedAt": "2026-11-21T10:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-qwen21-1.0.0.zip",
-      "sha256": "54aa4e4166155a0e537549b8effc4ab4418630344a102ea6b1d25d11f5510e3d"
+      "sha256": "54aa4e4166155a0e537549b8effc4ab4418630344a102ea6b1d25d11f5510e3d",
+      "resources": [
+        "qwen21",
+        "qwenmultiangle",
+        "inpaint_cropandstitch",
+        "kjnodes",
+        "qwen_angle_prompt",
+        "goohai_tools",
+        "layerstyle_node",
+        "comfyroll_node"
+      ]
     },
     {
       "id": "workflow-h3",
@@ -233,7 +260,21 @@
       "updatedAt": "2026-11-21T10:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3-1.0.0.zip",
-      "sha256": "278eed3c6b93ba9531b7540a51823bbaedd8e39b96198168563cddf0aa70045d"
+      "sha256": "278eed3c6b93ba9531b7540a51823bbaedd8e39b96198168563cddf0aa70045d",
+      "resources": [
+        "h3",
+        "viggle",
+        "h3-hyperflow",
+        "h3_te_speed_node",
+        "h3_audio_t8_node",
+        "h3_yc_nodes",
+        "h3_selflift_node",
+        "h3_solattn_node",
+        "h3_trt_vae_node",
+        "h3_vhs_node",
+        "kjnodes",
+        "h3_vdn_node"
+      ]
     },
     {
       "id": "workflow-h3image",
@@ -277,7 +318,12 @@
       "updatedAt": "2026-11-21T10:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3image-1.0.0.zip",
-      "sha256": "c813e1f51fc03e6e99b2a872659388f2c30f03c6783290156092d3028b985eb4"
+      "sha256": "c813e1f51fc03e6e99b2a872659388f2c30f03c6783290156092d3028b985eb4",
+      "resources": [
+        "h3-image",
+        "h3_realism_node",
+        "h3_audio_t8_node"
+      ]
     },
     {
       "id": "workflow-upscale",
@@ -322,7 +368,12 @@
       "updatedAt": "2026-11-21T10:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-upscale-1.0.0.zip",
-      "sha256": "f8a9c56592bc092e55b031c9a649b3f417877efd6678b8a9644c47200866cfc1"
+      "sha256": "f8a9c56592bc092e55b031c9a649b3f417877efd6678b8a9644c47200866cfc1",
+      "resources": [
+        "upscale",
+        "seedvr2_node",
+        "h3_vhs_node"
+      ]
     },
     {
       "id": "image-toolkit",
@@ -367,7 +418,27 @@
       "publishedAt": "2026-11-19T12:00:00.000Z",
       "updatedAt": "2026-11-24T05:52:14Z",
       "format": "module",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/image-toolkit.js"
+      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/image-toolkit.js",
+      "resources": [
+        "krea2-four-view",
+        "krea2_edit_node",
+        "OmniSR_X4_DIV2K",
+        "esrgan_x4plus",
+        "seedvr2_7b_dit",
+        "seedvr2_vae",
+        "seedvr2_dep_diffusers",
+        "seedvr2_dep_rotary",
+        "seedvr2_dep_omegaconf",
+        "seedvr2_dep_opencv",
+        "seedvr2_dep_einops",
+        "seedvr2_node",
+        "krea2_promptstyler_node",
+        "ultimate_sd_upscale_node",
+        "kjnodes",
+        "prompt-local",
+        "prompt_llama_node",
+        "prompt_te_man"
+      ]
     },
     {
       "id": "video-toolkit",
@@ -413,7 +484,18 @@
       "updatedAt": "2026-11-21T16:05:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-1.2.0.zip",
-      "sha256": "0380a07595cf7b5dbfa7dd0c413ed1207fb5aefa548bd87f4296293e25764f44"
+      "sha256": "0380a07595cf7b5dbfa7dd0c413ed1207fb5aefa548bd87f4296293e25764f44",
+      "resources": [
+        "upscale",
+        "h3",
+        "qwen21",
+        "seedvr2_node",
+        "h3_vhs_node",
+        "rife_node",
+        "qwen_image_2.1_bf16",
+        "p_q_image_2.1_6_steps",
+        "oldx_qwen21_character_replace"
+      ]
     },
     {
       "id": "video-toolkit-draft",
@@ -458,7 +540,10 @@
       "updatedAt": "2026-11-25T15:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-draft-1.2.2.zip",
-      "sha256": "f8ff38dd98f66735218b71644e481fa74b0226c2179ea7e9efc87fbea218a329"
+      "sha256": "f8ff38dd98f66735218b71644e481fa74b0226c2179ea7e9efc87fbea218a329",
+      "resources": [
+        "h3-fused-draft"
+      ]
     },
     {
       "id": "prompt-toolkit",
@@ -505,7 +590,12 @@
       "updatedAt": "2026-11-24T05:35:48Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/prompt-toolkit-1.0.1.zip",
-      "sha256": "53a7cb255110442cda27de3c7d6c1a3bcc08010f2471b69574069546aca021bc"
+      "sha256": "53a7cb255110442cda27de3c7d6c1a3bcc08010f2471b69574069546aca021bc",
+      "resources": [
+        "prompt-local",
+        "prompt_llama_node",
+        "prompt_te_man"
+      ]
     },
     {
       "id": "selection-toolkit",
@@ -633,7 +723,11 @@
       "updatedAt": "2026-11-21T00:00:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/generation-preview-1.1.0.zip",
-      "sha256": "61f0b4df4b11246f14de8b844b20a1ad3b93fa2313aaf11979f5007e08da537a"
+      "sha256": "61f0b4df4b11246f14de8b844b20a1ad3b93fa2313aaf11979f5007e08da537a",
+      "resources": [
+        "kjnodes",
+        "h3_tiny_vae"
+      ]
     },
     {
       "id": "model3d",
@@ -678,7 +772,15 @@
       "updatedAt": "2026-11-19T08:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/model3d-1.0.0.zip",
-      "sha256": "091d18f1a133d569438001304e7f5fcc9036f683d1d3c67a63d478b907d4c12b"
+      "sha256": "091d18f1a133d569438001304e7f5fcc9036f683d1d3c67a63d478b907d4c12b",
+      "resources": [
+        "image3d-scene",
+        "h3-image",
+        "qwen21",
+        "kjnodes",
+        "goohai_tools",
+        "te_speed_qwen_node"
+      ]
     },
     {
       "id": "right-click-gestures",
