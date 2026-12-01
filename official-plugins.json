@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T13:36:11.817Z",
+  "updatedAt": "2026-12-01T13:36:21.045Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -12,7 +12,7 @@
     {
       "id": "workflow-zimage",
       "name": "Z-Image Turbo（工作流）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "workflow",
       "summary": "专攻真实人像，快速，真实",
       "description": "Z-Image Turbo 工作流插件：携带工作流定义、默认参数与模型别名，并注册 SelfLift 生图加速配方；禁用插件后对应模型入口一并移除。",
@@ -30,7 +30,9 @@
         "加速"
       ],
       "icon": "icons/workflow-zimage.svg",
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-zimage-1.0.1.zip"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -46,12 +48,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 工作流迁入插件卡；工作流定义、默认参数、模型别名与加速配方随插件。",
+      "changelog": "1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；工作流定义、默认参数、模型别名与加速配方随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-11-21T10:30:00.000Z",
+      "updatedAt": "2026-12-01T13:36:21.045Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-zimage-1.0.0.zip",
-      "sha256": "2819b4d03135b24a6d58fe50cf8e86b6935bddbd9b931f38c50b2e3d7f6eb6c7",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-zimage-1.0.1.zip",
+      "sha256": "a5f3281ea9d4f7877fe773e9c54ce03d33f26dcfbde44ab5bd59b08cbd165485",
       "resources": [
         "zimage"
       ]
