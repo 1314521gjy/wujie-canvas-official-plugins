@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T13:35:55.025Z",
+  "updatedAt": "2026-12-01T13:36:03.458Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -59,7 +59,7 @@
     {
       "id": "workflow-moss",
       "name": "MOSS-Image（工作流）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "workflow",
       "summary": "二次元生图神器",
       "description": "MOSS-Image 工作流插件：携带 8/12/50 步档位、int8/bf16 精度变体与档位/精度设置区段，并兼容旧模型 id。",
@@ -78,7 +78,9 @@
         "精度"
       ],
       "icon": "icons/workflow-moss.svg",
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-moss-1.0.1.zip"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -94,12 +96,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 工作流迁入插件卡；档位、精度与旧模型 id 兼容随插件。",
+      "changelog": "1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；档位、精度与旧模型 id 兼容随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-11-21T10:30:00.000Z",
+      "updatedAt": "2026-12-01T13:36:03.458Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-moss-1.0.0.zip",
-      "sha256": "8dad2bf95ac789084aa2585e9dd3a22b092a03cd9bf21f3c26e1f3df305c7d0a",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-moss-1.0.1.zip",
+      "sha256": "4c1b6f1d9986f5bf45fff4f9e036703329c46e767d985051b250037324b03563",
       "resources": [
         "moss",
         "tespeed_moss",
