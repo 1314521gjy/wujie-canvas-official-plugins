@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T13:35:46.245Z",
+  "updatedAt": "2026-12-01T13:35:55.025Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -109,7 +109,7 @@
     {
       "id": "workflow-krea2",
       "name": "Krea2（工作流）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "workflow",
       "summary": "全能选手，但速度较慢，画面艺术感极强，开源生图模型的质量天花板",
       "description": "Krea2 工作流插件：携带 Turbo/四视图工作流、官方 FP8/INT8 底模、生成档位与 SelfLift 生成加速设置。",
@@ -128,7 +128,9 @@
         "加速"
       ],
       "icon": "icons/workflow-krea2.svg",
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-krea2-1.0.1.zip"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -144,12 +146,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 工作流迁入插件卡；档位、四视图与 SelfLift 加速随插件。",
+      "changelog": "1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；档位、四视图与 SelfLift 加速随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-11-21T10:30:00.000Z",
+      "updatedAt": "2026-12-01T13:35:55.025Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-krea2-1.0.0.zip",
-      "sha256": "839bb6ab8e39caade2ba395683af1efc4feb28f4e86cbee52f926873edfb4cf6",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-krea2-1.0.1.zip",
+      "sha256": "f411f14cf9dabfb5e68e87f34fffc432687096febe7a678822018636f0651583",
       "resources": [
         "krea2",
         "krea2-four-view",
