@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T13:36:29.588Z",
+  "updatedAt": "2026-12-01T17:02:43.391Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -61,7 +61,7 @@
     {
       "id": "workflow-moss",
       "name": "MOSS-Image（工作流）",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "kind": "workflow",
       "summary": "二次元生图神器",
       "description": "MOSS-Image 工作流插件：携带 8/12/50 步档位、int8/bf16 精度变体与档位/精度设置区段，并兼容旧模型 id。",
@@ -81,7 +81,7 @@
       ],
       "icon": "icons/workflow-moss.svg",
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-moss-1.0.1.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-moss-1.0.2.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -98,12 +98,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；档位、精度与旧模型 id 兼容随插件。",
+      "changelog": "1.0.2 · 布局弹窗 z1400/限高修\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；档位、精度与旧模型 id 兼容随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-12-01T13:36:03.458Z",
+      "updatedAt": "2026-12-01T17:02:43.391Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-moss-1.0.1.zip",
-      "sha256": "4c1b6f1d9986f5bf45fff4f9e036703329c46e767d985051b250037324b03563",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-moss-1.0.2.zip",
+      "sha256": "563c5f7aeaabd17cee05909ecc24d76989b65477b473cbb306552fb0cb07eb01",
       "resources": [
         "moss",
         "tespeed_moss",
