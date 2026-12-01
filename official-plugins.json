@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T17:46:21.528Z",
+  "updatedAt": "2026-12-01T18:14:25.146Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -510,7 +510,7 @@
         "seedvr2_node",
         "h3_vhs_node",
         "rife_node",
-        "qwen_image_2.1_bf16",
+        "qwen_image_2.1_turbo_int8_convrot",
         "p_q_image_2.1_6_steps",
         "oldx_qwen21_character_replace"
       ],
