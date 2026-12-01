@@ -5,7 +5,7 @@
 ## 维护源
 
 - 插件维护仓（私有）：`1314521gjy/wujie-canvas-plugins` @ `5870082e3dcd111e7d0046b514504a4466833907`
-- 构建输入归档（本机）：`C:/Users/Administrator/Documents/Qoder/2026-10-24/07842353-plugin-archive-20261201`（`tree/infinite-canvas/plugins/canvas/`、`tree/comfyui-gateway/plugins/`、`tree/infinite-canvas/web/public/plugins/`）
+- 构建输入归档：私有维护树（不在发行面公开）
 - 核心与运行框架（私有）：`1314521gjy/wujie-canvas-core`
 
 逐插件的版本、产物与 sha256 见 [PROVENANCE.md](./PROVENANCE.md)。

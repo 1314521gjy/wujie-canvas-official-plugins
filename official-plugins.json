@@ -103,7 +103,7 @@
       "updatedAt": "2026-12-01T17:46:21.528Z",
       "format": "package",
       "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-moss-1.0.3.zip",
-      "sha256": "e908aa7596667e9cf22d041e1479c294b11bf8ae703561ca1a1e5304cdb1252c",
+      "sha256": "88b9ec6f5844d51095d716fd576d6896b14ce52cfcbca25f530d043cf41e21c5",
       "resources": [
         "moss",
         "tespeed_moss",
@@ -330,7 +330,7 @@
       "updatedAt": "2026-12-01T13:35:46.245Z",
       "format": "package",
       "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-h3image-1.0.1.zip",
-      "sha256": "3760477bc848baa860b6dbb644ab382978efeba68705bd71885f7d38017f6563",
+      "sha256": "b0dccfc9bb74d9ddcdb6c4f779af2d8252c91cbfa0a3e035c3be2dec324dad1b",
       "resources": [
         "h3-image",
         "h3_realism_node",
@@ -380,7 +380,7 @@
       "updatedAt": "2026-11-21T10:30:00.000Z",
       "format": "package",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-upscale-1.0.0.zip",
-      "sha256": "f8a9c56592bc092e55b031c9a649b3f417877efd6678b8a9644c47200866cfc1",
+      "sha256": "87ff090c442e79d5da0318de88e41b7eed94ab70ac61e6dd251878082145a903",
       "resources": [
         "upscale",
         "seedvr2_node",

@@ -2,7 +2,7 @@
 
 - 生成日期：2026-12-01
 - 插件维护源：`1314521gjy/wujie-canvas-plugins` @ `5870082e3dcd111e7d0046b514504a4466833907`
-- 构建输入归档：`C:/Users/Administrator/Documents/Qoder/2026-10-24/07842353-plugin-archive-20261201`
+- 构建输入归档：私有维护树（不在发行面公开）
 - 生成方式：client js 取自归档 `tree/infinite-canvas/web/public/plugins/<id>.js`（逐文件 sha256 核对）；package zip 以归档内两侧插件清单（canvas plugin.json + gateway plugin.json）合并为根 plugin.json，装入 client 产物 `index.js` 与网关半边自身文件后打包。
 - 已下架（不在本仓）：video-pilot、model-pilot（源移入归档 `_deleted/`，维护仓对应提交删除）。
 - 不包含：任何核心源码（`comfyui-gateway/src`、`dist-core`、`tools`、`web/src`）、SDK/registry/template、基础模型家族声明（已并入核心）、`plugins/<id>` 源码目录。
