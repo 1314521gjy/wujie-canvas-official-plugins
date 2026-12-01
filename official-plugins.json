@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T13:35:37.151Z",
+  "updatedAt": "2026-12-01T13:35:46.245Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -281,7 +281,7 @@
     {
       "id": "workflow-h3image",
       "name": "H3-Image（工作流）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "workflow",
       "summary": "原生16mp超清大图，中等的生图速度，上等的生图质量，兼顾生图和图片编辑。",
       "description": "H3-Image 工作流插件：携带 MiniMax H3-Image 文生图与编辑工作流定义、默认参数和模型别名。",
@@ -299,7 +299,9 @@
         "编辑"
       ],
       "icon": "icons/workflow-h3image.svg",
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3image-1.0.1.zip"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -315,12 +317,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 工作流迁入插件卡。",
+      "changelog": "1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-11-21T10:30:00.000Z",
+      "updatedAt": "2026-12-01T13:35:46.245Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3image-1.0.0.zip",
-      "sha256": "c813e1f51fc03e6e99b2a872659388f2c30f03c6783290156092d3028b985eb4",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-h3image-1.0.1.zip",
+      "sha256": "3760477bc848baa860b6dbb644ab382978efeba68705bd71885f7d38017f6563",
       "resources": [
         "h3-image",
         "h3_realism_node",
