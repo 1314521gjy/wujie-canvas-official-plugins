@@ -1,4 +1,4 @@
-// infinite-canvas/plugins/canvas/video-toolkit/src/video-frame.js
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/video-frame.js
 function waitForVideo(video, eventName) {
   return new Promise((resolve, reject) => {
     const finish = () => {
@@ -52,7 +52,7 @@ function fitWithin(width, height, maxWidth, maxHeight) {
   return { width: w * scale, height: h * scale };
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/video-tasks.js
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/video-tasks.js
 function unwrap(payload) {
   return payload?.data ?? payload;
 }
@@ -155,7 +155,7 @@ async function waitForVideoTask(gatewayUrl, taskId, signal) {
   }
 }
 
-// infinite-canvas/plugins/canvas/sdk/src/runtime.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/sdk/src/runtime.ts
 function getRuntime() {
   const runtime3 = globalThis.InfiniteCanvasRuntime;
   if (!runtime3) {
@@ -178,7 +178,7 @@ function useTranslation() {
 }
 var lucide = getRuntime().lucide;
 
-// infinite-canvas/plugins/canvas/sdk/src/jsx-runtime.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/sdk/src/jsx-runtime.ts
 var Fragment = /* @__PURE__ */ Symbol.for("infinite-canvas.jsx.fragment");
 function createElement(type, props, key) {
   const react = getReact();
@@ -191,7 +191,7 @@ function jsx(type, props, key) {
 }
 var jsxs = jsx;
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/video-edit-popup.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/video-edit-popup.tsx
 function captureFrame(video, mask) {
   const width = video.videoWidth || 640;
   const height = video.videoHeight || 360;
@@ -656,7 +656,7 @@ function CanvasVideoEditPopup({ host, payload, open, close }) {
   ] });
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/video-upscale-dialog.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/video-upscale-dialog.tsx
 function CanvasNodeVideoUpscaleDialog({ host, payload, open, close }) {
   const { Button, Modal } = getAntd();
   const Maximize2 = getRuntime().lucide.Maximize2;
@@ -865,7 +865,7 @@ function CanvasNodeVideoUpscaleDialog({ host, payload, open, close }) {
   );
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/reference.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/reference.ts
 var MAX_REFERENCES = 9;
 var CELL_SCALE = 1.5;
 function gridOf(count) {
@@ -981,7 +981,7 @@ async function transformVideoReference(ctx) {
   return { references: [composite] };
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/reference-preference.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/reference-preference.tsx
 function configStore() {
   return getRuntime().services.useConfigStore;
 }
@@ -991,12 +991,15 @@ function ReferenceAccelerationPreference() {
   const store = configStore();
   const enabled = store((state) => Boolean(state.config.referenceAcceleration));
   return /* @__PURE__ */ jsxs("div", { className: "flex items-center justify-between gap-3", children: [
-    /* @__PURE__ */ jsx("span", { className: "text-sm", children: t("config.preferences.referenceAcceleration") }),
+    /* @__PURE__ */ jsxs("div", { className: "min-w-0", children: [
+      /* @__PURE__ */ jsx("div", { className: "text-sm", children: t("config.preferences.referenceAcceleration") }),
+      /* @__PURE__ */ jsx("div", { className: "mt-0.5 text-xs opacity-60", children: t("config.preferences.referenceAccelerationDescription") })
+    ] }),
     /* @__PURE__ */ jsx(Switch, { checked: enabled, onChange: (checked) => store.getState().updateConfig("referenceAcceleration", checked) })
   ] });
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/viggle-mode-section.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/viggle-mode-section.tsx
 var MODES = [
   { value: "swap", labelKey: "viggleSwap" },
   { value: "edit", labelKey: "viggleEdit" }
@@ -1011,7 +1014,7 @@ function ViggleModeSection({ ctx }) {
   ] });
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/viggle-settings-section.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/viggle-settings-section.tsx
 var runtime = () => getRuntime();
 function SettingGroup({ title, color, children }) {
   return /* @__PURE__ */ jsxs("div", { className: "space-y-2.5", children: [
@@ -1074,7 +1077,7 @@ function VideoSuppressSection() {
   return null;
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/viggle-prompt-section.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/viggle-prompt-section.tsx
 var paramsOf = (ctx) => ctx.node.metadata?.params || {};
 function viggleEditing(ctx) {
   return String(paramsOf(ctx).viggleMode ?? "swap") === "edit";
@@ -1169,7 +1172,7 @@ async function vigglePromptOptimize(ctx) {
   };
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/reference-prep.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/reference-prep.ts
 var POLL_INTERVAL_MS = 2500;
 function absolute2(gatewayUrl, url) {
   try {
@@ -1286,7 +1289,7 @@ async function runReferencePrepare(host, videoNode) {
   }
 }
 
-// infinite-canvas/plugins/canvas/video-toolkit/src/index.js
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/video-toolkit/src/index.js
 var runtime2 = () => globalThis.InfiniteCanvasRuntime;
 function icon(name2) {
   const Icon = runtime2().lucide?.[name2];

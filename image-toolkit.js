@@ -2,7 +2,7 @@ var __defProp = Object.defineProperty;
 var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
 var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
 
-// infinite-canvas/plugins/canvas/sdk/src/runtime.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/sdk/src/runtime.ts
 function getRuntime() {
   const runtime3 = globalThis.InfiniteCanvasRuntime;
   if (!runtime3) {
@@ -27,7 +27,7 @@ function useTranslation() {
 }
 var lucide = getRuntime().lucide;
 
-// infinite-canvas/plugins/canvas/sdk/src/jsx-runtime.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/sdk/src/jsx-runtime.ts
 var Fragment = /* @__PURE__ */ Symbol.for("infinite-canvas.jsx.fragment");
 function createElement(type, props, key) {
   const react = getReact();
@@ -40,7 +40,7 @@ function jsx(type, props, key) {
 }
 var jsxs = jsx;
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/caption-section.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/caption-section.tsx
 var jobs = /* @__PURE__ */ new Map();
 var runtime = () => getRuntime();
 function configOf() {
@@ -140,17 +140,50 @@ function CaptionSubmit({ ctx }) {
   );
 }
 function CaptionNotice({ ctx }) {
-  const { Button } = getAntd();
+  const { Button, Select } = getAntd();
   const theme = ctx.theme;
   const engine = engineOf(ctx);
   const available = boolEngineAvailable(ctx, "qwen");
   const cloud = cloudReady();
+  const cloudModel = String(configOf().promptCloudModel || "").trim();
   const select = (next) => update(ctx, { captionEngine: next });
+  const options = [
+    {
+      value: "qwen35",
+      label: `${ctx.t("canvas.promptPanel.captionEngineLocal")}${available ? "" : `\uFF08${ctx.t("canvas.promptPanel.captionNotInstalled")}\uFF09`}`,
+      disabled: !available
+    },
+    {
+      value: "cloud",
+      label: cloud ? `${ctx.t("canvas.promptPanel.captionEngineCloud")}\uFF08${cloudModel}\uFF09` : `${ctx.t("canvas.promptPanel.captionEngineCloud")}\uFF08\u672A\u914D\u7F6E\uFF09`,
+      disabled: !cloud
+    }
+  ];
   return /* @__PURE__ */ jsxs("div", { className: "mb-2 flex flex-wrap items-center gap-2", style: { color: theme.node.muted }, children: [
     /* @__PURE__ */ jsx("span", { className: "text-[11px]", children: ctx.t("canvas.promptPanel.captionEngine") }),
-    /* @__PURE__ */ jsx(Button, { size: "small", type: engine === "qwen35" ? "primary" : "default", disabled: !available, title: available ? void 0 : ctx.t("canvas.promptPanel.captionLocalMissing"), onClick: () => select("qwen35"), children: `${ctx.t("canvas.promptPanel.captionEngineLocal")}${available ? "" : ` (${ctx.t("canvas.promptPanel.captionNotInstalled")})`}` }),
-    cloud ? /* @__PURE__ */ jsx(Button, { size: "small", type: engine === "cloud" ? "primary" : "default", onClick: () => select("cloud"), children: ctx.t("canvas.promptPanel.captionEngineCloud") }) : null,
-    engine ? /* @__PURE__ */ jsx(Button, { size: "small", type: "text", onClick: () => update(ctx, { captionEngine: void 0 }), children: ctx.t("canvas.promptPanel.captionModeExit") }) : null,
+    /* @__PURE__ */ jsx(
+      Select,
+      {
+        size: "small",
+        className: "min-w-[190px]",
+        value: engine,
+        placeholder: "\u9009\u62E9\u53CD\u63A8\u6A21\u578B",
+        options,
+        onChange: (next) => next && select(next)
+      }
+    ),
+    engine ? /* @__PURE__ */ jsx(
+      Button,
+      {
+        type: "text",
+        size: "small",
+        className: "!h-7 !w-7 !min-w-7 !p-0",
+        icon: icon("X"),
+        title: "\u9000\u51FA\u53CD\u63A8",
+        "aria-label": "\u9000\u51FA\u53CD\u63A8",
+        onClick: () => update(ctx, { captionEngine: void 0 })
+      }
+    ) : null,
     engine === "qwen35" && !available ? /* @__PURE__ */ jsxs("span", { className: "flex min-w-0 items-center gap-2 rounded-lg border border-amber-200 bg-amber-50 px-2.5 py-1.5 text-[11px] text-amber-800 dark:border-amber-900/60 dark:bg-amber-950/30 dark:text-amber-200", children: [
       /* @__PURE__ */ jsx("span", { className: "min-w-0 truncate", children: ctx.t("canvas.promptPanel.captionLocalMissing") }),
       /* @__PURE__ */ jsx("button", { type: "button", className: "shrink-0 underline underline-offset-2", onClick: () => openResources(), children: ctx.t("canvas.promptPanel.captionInstall") })
@@ -29473,7 +29506,7 @@ var WebGLRenderer = class {
   }
 };
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/lib/camera-orbit-widget.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/lib/camera-orbit-widget.ts
 var CameraWidget = class {
   constructor(options) {
     __publicField(this, "container");
@@ -30149,7 +30182,7 @@ var CameraWidget = class {
   }
 };
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/camera-orbit-preview.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/camera-orbit-preview.tsx
 var clampDistance = (value) => Math.min(10, Math.max(1, value));
 function CameraOrbitPreview({ dataUrl, params, onChange }) {
   const containerRef = useRef(null);
@@ -30204,10 +30237,10 @@ function CameraOrbitPreview({ dataUrl, params, onChange }) {
       widget.setState({ azimuth, elevation, distance });
     }
   }, [params.horizontalAngle, params.pitchAngle, params.cameraDistance]);
-  return /* @__PURE__ */ jsx("div", { className: "relative min-h-[340px] w-full flex-1 overflow-hidden", children: /* @__PURE__ */ jsx("div", { ref: containerRef, className: "absolute inset-0" }) });
+  return /* @__PURE__ */ jsx("div", { className: "relative min-h-0 w-full flex-1 overflow-hidden", style: { minHeight: 0, flex: 1 }, children: /* @__PURE__ */ jsx("div", { ref: containerRef, className: "absolute inset-0" }) });
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/lib/angle-prompt.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/lib/angle-prompt.ts
 function angleViewLabel(signed, t) {
   const abs = Math.abs(signed);
   const right = signed > 0;
@@ -30241,7 +30274,7 @@ function buildAnglePrompt(params, t) {
   return t("canvas.generation.anglePrompt", { angle: buildAngleLabel(params, t) });
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/lib/gateway-image.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/lib/gateway-image.ts
 async function sourceDataUrl(node, signal) {
   const content = String(node.metadata?.content || "");
   if (content.startsWith("data:")) return content;
@@ -30286,7 +30319,7 @@ function fitNodeSize(width, height, maxWidth, maxHeight) {
   return { width: w * scale, height: h * scale };
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/angle-dialog.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/angle-dialog.tsx
 var defaultParams = {
   horizontalAngle: 0,
   pitchAngle: 9,
@@ -30373,56 +30406,58 @@ function CanvasNodeAngleDialog({ host, payload, close }) {
       job.finish();
     }
   };
-  return /* @__PURE__ */ jsx(Modal, { title: null, open: Boolean(dataUrl), onCancel: close, footer: null, width: 1e3, centered: true, destroyOnHidden: true, children: /* @__PURE__ */ jsxs("div", { className: "space-y-5", children: [
-    /* @__PURE__ */ jsxs("div", { children: [
-      /* @__PURE__ */ jsx("h2", { className: "text-xl font-semibold", children: t("canvas.editors.angleTitle") }),
-      /* @__PURE__ */ jsx("p", { className: "mt-1 text-sm opacity-60", children: t("canvas.editors.angleDescription") })
-    ] }),
-    /* @__PURE__ */ jsxs("div", { className: "grid gap-6 md:grid-cols-[minmax(380px,1fr)_360px]", children: [
-      /* @__PURE__ */ jsxs("div", { className: "flex min-h-[380px] flex-col overflow-hidden rounded-xl border", children: [
-        /* @__PURE__ */ jsx(CameraOrbitPreview, { dataUrl, params, onChange: setParams }),
-        /* @__PURE__ */ jsxs("div", { className: "flex shrink-0 items-center justify-between gap-2 border-t border-black/10 px-3 py-2 dark:border-white/10", children: [
-          /* @__PURE__ */ jsx(Button, { size: "small", className: "w-fit", icon: /* @__PURE__ */ jsx(RotateCcw, { className: "size-4" }), onClick: () => setParams(defaultParams), children: t("canvas.editors.reset") }),
-          /* @__PURE__ */ jsx("span", { className: "text-[11px] opacity-50", children: t("canvas.editors.orbitHint") })
-        ] })
+  return /* @__PURE__ */ jsx(Modal, { title: null, open: Boolean(dataUrl), onCancel: close, footer: null, width: 1e3, centered: true, destroyOnHidden: true, children: /* @__PURE__ */ jsxs("div", { className: "flex flex-col", style: { maxHeight: "calc(100dvh - 160px)" }, children: [
+    /* @__PURE__ */ jsxs("div", { className: "min-h-0 flex-1 space-y-5 overflow-y-auto pr-1", style: { minHeight: 0, flex: 1 }, children: [
+      /* @__PURE__ */ jsxs("div", { children: [
+        /* @__PURE__ */ jsx("h2", { className: "text-xl font-semibold", children: t("canvas.editors.angleTitle") }),
+        /* @__PURE__ */ jsx("p", { className: "mt-1 text-sm opacity-60", children: t("canvas.editors.angleDescription") })
       ] }),
-      /* @__PURE__ */ jsxs("div", { className: "space-y-6 py-2", children: [
-        /* @__PURE__ */ jsxs("div", { className: "grid grid-cols-[88px_1fr] items-center gap-4", children: [
-          /* @__PURE__ */ jsx("span", { className: "font-medium opacity-75", children: t("canvas.editors.scope") }),
-          /* @__PURE__ */ jsx(
-            Segmented,
-            {
-              className: "w-fit",
-              value: params.angleScope,
-              options: [
-                { label: t("canvas.editors.scopeScene"), value: "scene" },
-                { label: t("canvas.editors.scopeCharacter"), value: "character" }
-              ],
-              onChange: (value) => update2("angleScope", value)
-            }
-          )
+      /* @__PURE__ */ jsxs("div", { className: "grid gap-6 md:grid-cols-[minmax(380px,1fr)_360px]", children: [
+        /* @__PURE__ */ jsxs("div", { className: "flex flex-col overflow-hidden rounded-xl border", style: { height: "clamp(240px, 48vh, 420px)" }, children: [
+          /* @__PURE__ */ jsx(CameraOrbitPreview, { dataUrl, params, onChange: setParams }),
+          /* @__PURE__ */ jsxs("div", { className: "flex shrink-0 items-center justify-between gap-2 border-t border-black/10 px-3 py-2 dark:border-white/10", style: { flexShrink: 0 }, children: [
+            /* @__PURE__ */ jsx(Button, { size: "small", className: "w-fit", icon: /* @__PURE__ */ jsx(RotateCcw, { className: "size-4" }), onClick: () => setParams(defaultParams), children: t("canvas.editors.reset") }),
+            /* @__PURE__ */ jsx("span", { className: "text-[11px] opacity-50", children: t("canvas.editors.orbitHint") })
+          ] })
         ] }),
-        /* @__PURE__ */ jsx(AngleSlider, { label: t("canvas.editors.horizontal"), value: params.horizontalAngle, min: 0, max: 360, step: 1, suffix: "deg", onChange: (value) => update2("horizontalAngle", value) }),
-        /* @__PURE__ */ jsx(AngleSlider, { label: t("canvas.editors.pitch"), value: params.pitchAngle, min: -30, max: 60, step: 1, suffix: "deg", onChange: (value) => update2("pitchAngle", value) }),
-        /* @__PURE__ */ jsx(AngleSlider, { label: t("canvas.editors.distance"), value: params.cameraDistance, min: 1, max: 10, step: 0.1, onChange: (value) => update2("cameraDistance", value) }),
-        /* @__PURE__ */ jsxs("div", { className: "grid grid-cols-[88px_1fr_72px] items-center gap-4", children: [
-          /* @__PURE__ */ jsx("span", { className: "font-medium opacity-75", children: t("canvas.editors.lens") }),
-          /* @__PURE__ */ jsx(
-            Segmented,
-            {
-              className: "w-fit",
-              value: params.wideAngle ? "wide" : "standard",
-              options: [
-                { label: t("canvas.editors.standard"), value: "standard" },
-                { label: t("canvas.editors.wide"), value: "wide" }
-              ],
-              onChange: (value) => update2("wideAngle", value === "wide")
-            }
-          )
+        /* @__PURE__ */ jsxs("div", { className: "space-y-6 py-2", children: [
+          /* @__PURE__ */ jsxs("div", { className: "grid grid-cols-[88px_1fr] items-center gap-4", children: [
+            /* @__PURE__ */ jsx("span", { className: "font-medium opacity-75", children: t("canvas.editors.scope") }),
+            /* @__PURE__ */ jsx(
+              Segmented,
+              {
+                className: "w-fit",
+                value: params.angleScope,
+                options: [
+                  { label: t("canvas.editors.scopeScene"), value: "scene" },
+                  { label: t("canvas.editors.scopeCharacter"), value: "character" }
+                ],
+                onChange: (value) => update2("angleScope", value)
+              }
+            )
+          ] }),
+          /* @__PURE__ */ jsx(AngleSlider, { label: t("canvas.editors.horizontal"), value: params.horizontalAngle, min: 0, max: 360, step: 1, suffix: "deg", onChange: (value) => update2("horizontalAngle", value) }),
+          /* @__PURE__ */ jsx(AngleSlider, { label: t("canvas.editors.pitch"), value: params.pitchAngle, min: -30, max: 60, step: 1, suffix: "deg", onChange: (value) => update2("pitchAngle", value) }),
+          /* @__PURE__ */ jsx(AngleSlider, { label: t("canvas.editors.distance"), value: params.cameraDistance, min: 1, max: 10, step: 0.1, onChange: (value) => update2("cameraDistance", value) }),
+          /* @__PURE__ */ jsxs("div", { className: "grid grid-cols-[88px_1fr_72px] items-center gap-4", children: [
+            /* @__PURE__ */ jsx("span", { className: "font-medium opacity-75", children: t("canvas.editors.lens") }),
+            /* @__PURE__ */ jsx(
+              Segmented,
+              {
+                className: "w-fit",
+                value: params.wideAngle ? "wide" : "standard",
+                options: [
+                  { label: t("canvas.editors.standard"), value: "standard" },
+                  { label: t("canvas.editors.wide"), value: "wide" }
+                ],
+                onChange: (value) => update2("wideAngle", value === "wide")
+              }
+            )
+          ] })
         ] })
       ] })
     ] }),
-    /* @__PURE__ */ jsx("div", { className: "flex justify-end", children: /* @__PURE__ */ jsx(Button, { type: "primary", size: "large", icon: /* @__PURE__ */ jsx(WandSparkles, { className: "size-4" }), onClick: () => void run(params), children: t("canvas.editors.aiGenerate") }) })
+    /* @__PURE__ */ jsx("div", { className: "flex shrink-0 justify-end pt-3", style: { flexShrink: 0 }, children: /* @__PURE__ */ jsx(Button, { type: "primary", size: "large", icon: /* @__PURE__ */ jsx(WandSparkles, { className: "size-4" }), onClick: () => void run(params), children: t("canvas.editors.aiGenerate") }) })
   ] }) });
 }
 function AngleSlider({ label, value, min, max, step, suffix = "", onChange }) {
@@ -30437,7 +30472,7 @@ function AngleSlider({ label, value, min, max, step, suffix = "", onChange }) {
   ] });
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/lib/use-image-editor-viewport.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/lib/use-image-editor-viewport.ts
 var minZoom = 1;
 var maxZoom = 4;
 var zoomStep = 1.2;
@@ -30637,7 +30672,7 @@ function clamp2(value, min, max) {
   return Math.min(max, Math.max(min, value));
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/lib/image-meta.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/lib/image-meta.ts
 function readImageMeta(dataUrl) {
   return new Promise((resolve) => {
     const image = new Image();
@@ -30649,7 +30684,7 @@ function readImageMeta(dataUrl) {
   });
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/lib/crop-image.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/lib/crop-image.ts
 function loadImage(dataUrl) {
   return new Promise((resolve) => {
     const image = new Image();
@@ -30677,7 +30712,7 @@ async function cropDataUrl(dataUrl, crop) {
   return drawCrop(image, sx, sy, size, size);
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/crop-dialog.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/crop-dialog.tsx
 var handles = ["nw", "n", "ne", "e", "se", "s", "sw", "w"];
 var minSize = 0.06;
 var defaultCrop = { x: 0.12, y: 0.12, width: 0.76, height: 0.76 };
@@ -30941,7 +30976,7 @@ function gcd(a, b) {
   return b ? gcd(b, a % b) : Math.max(1, a);
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/lib/upscale.ts
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/lib/upscale.ts
 async function requestUpscaleWorkflows(gatewayUrl, signal) {
   const response = await fetch(`${gatewayUrl.replace(/\/+$/, "")}/api/upscale/workflows`, { signal });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
@@ -30971,7 +31006,7 @@ async function requestUpscale(gatewayUrl, imageDataUrl, options) {
   throw new Error("\u8D85\u5206\u63A5\u53E3\u6CA1\u6709\u8FD4\u56DE\u56FE\u7247");
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/super-resolve-dialog.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/super-resolve-dialog.tsx
 var SCALES = [2, 3, 4];
 var MAX_OUTPUT_EDGE = 4096;
 function optionValue(option) {
@@ -31283,7 +31318,7 @@ function ParameterField({ parameter, value, onChange }) {
   ] });
 }
 
-// infinite-canvas/plugins/canvas/image-toolkit/src/index.tsx
+// ../07842353-plugins-repo/infinite-canvas/plugins/canvas/image-toolkit/src/index.tsx
 var FOUR_VIEW_PROMPT = "Convert the character in the image to a Character Sheet showing a face close-up, front full body, side full body and back full body views";
 var runtime2 = () => getRuntime();
 function icon2(name2) {
@@ -31292,7 +31327,7 @@ function icon2(name2) {
 }
 var id = "image-toolkit";
 var name = "\u56FE\u7247\u4FBF\u6377\u5DE5\u5177\u5305";
-var version = "1.0.2";
+var version = "1.0.4";
 var description = "\u56FE\u7247\u5361\u5FEB\u6377\u5DE5\u5177\uFF1A\u53CD\u63A8\u63D0\u793A\u8BCD\u3001\u955C\u5934\u89D2\u5EA6\u3001\u56DB\u89C6\u56FE\u3001\u88C1\u5207\u3001\u653E\u5927\u4E0E AI \u8D85\u5206\uFF1B\u56FE\u7247\u5BF9\u6BD4\u5728\u591A\u9009\u5DE5\u5177\u5305\u3002";
 var inject = ["canvas"];
 var captionWhen = (ctx) => ctx.node.type === "text";

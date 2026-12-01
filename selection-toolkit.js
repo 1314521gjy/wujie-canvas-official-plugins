@@ -198,8 +198,8 @@ function icon(name2) {
   const Icon = runtime().lucide?.[name2];
   return Icon ? h(Icon, { className: "size-4" }) : "\u2022";
 }
-var mediaWithContent = (node) => (node.type === "image" || node.type === "video") && Boolean(node.metadata?.content);
-var videoWithContent = (node) => node.type === "video" && Boolean(node.metadata?.content);
+var mediaWithContent = (node, host) => Boolean(node.metadata?.content) && Boolean(host.getNodeMediaKind(node));
+var videoWithContent = (node, host) => host.getNodeMediaKind(node) === "video" && Boolean(node.metadata?.content);
 function extensionFor(node) {
   const content = String(node.metadata?.content || "");
   const mime = String(node.metadata?.mimeType || "");
@@ -305,7 +305,7 @@ function syncPlay(nodes) {
 }
 var id = "selection-toolkit";
 var name = "\u591A\u9009\u5DE5\u5177\u5305";
-var version = "1.1.1";
+var version = "1.2.0";
 var description = "\u591A\u9009\u5DE5\u5177\u6761\u7684\u6279\u91CF\u4E0B\u8F7D\u3001\u540C\u6B65\u64AD\u653E\u4E0E\u56FE\u7247\u5BF9\u6BD4\uFF08\u539F\u4F4D\u7F6E\u3001\u539F\u987A\u5E8F\uFF1B\u5BF9\u6BD4\u652F\u6301\u6EDA\u8F6E\u653E\u5927\uFF09\u3002";
 var inject = ["canvas"];
 function apply(ctx) {
@@ -347,8 +347,8 @@ function apply(ctx) {
       label: t("canvas.nodeToolbar.batchDownload"),
       icon: icon("Download"),
       order: 10,
-      when: (nodes) => nodes.filter(mediaWithContent).length >= 2,
-      run: ({ nodes, host }) => host.tools.runBatch("canvas.batchDownload", nodes.filter(mediaWithContent).map((node) => node.id))
+      when: (nodes, host) => nodes.filter((node) => mediaWithContent(node, host)).length >= 2,
+      run: ({ nodes, host }) => host.tools.runBatch("canvas.batchDownload", nodes.filter((node) => mediaWithContent(node, host)).map((node) => node.id))
     })
   );
   ctx.effect(
@@ -358,8 +358,8 @@ function apply(ctx) {
       label: t("canvas.nodeToolbar.syncPlay"),
       icon: icon("Play"),
       order: 20,
-      when: (nodes) => nodes.filter(videoWithContent).length >= 2,
-      run: ({ nodes, host }) => host.tools.runBatch("canvas.syncPlay", nodes.filter(videoWithContent).map((node) => node.id))
+      when: (nodes, host) => nodes.filter((node) => videoWithContent(node, host)).length >= 2,
+      run: ({ nodes, host }) => host.tools.runBatch("canvas.syncPlay", nodes.filter((node) => videoWithContent(node, host)).map((node) => node.id))
     })
   );
   ctx.effect(
@@ -369,7 +369,7 @@ function apply(ctx) {
       label: t("canvas.nodeToolbar.compare"),
       icon: icon("Columns2"),
       order: 30,
-      when: (nodes) => nodes.length === 2 && nodes.every((node) => node.type === "image" && Boolean(node.metadata?.content)),
+      when: (nodes, host) => nodes.length === 2 && nodes.every((node) => host.getNodeMediaKind(node) === "image" && Boolean(node.metadata?.content)),
       run: ({ nodes, host }) => host.tools.run("selection-toolkit.compare", nodes[0].id, { compareNodeId: nodes[1].id })
     })
   );

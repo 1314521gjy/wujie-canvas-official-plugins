@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T00:00:00.000Z",
+  "updatedAt": "2026-12-01T20:00:00.000Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -14,7 +14,7 @@
       "name": "Z-Image Turbo（工作流）",
       "version": "1.0.0",
       "kind": "workflow",
-      "summary": "Z-Image Turbo 文生图工作流；含 SelfLift 生图加速配方，禁用后模型入口一并移除。",
+      "summary": "专攻真实人像，快速，真实",
       "description": "Z-Image Turbo 工作流插件：携带工作流定义、默认参数与模型别名，并注册 SelfLift 生图加速配方；禁用插件后对应模型入口一并移除。",
       "author": {
         "name": "无界工作台"
@@ -61,7 +61,7 @@
       "name": "MOSS-Image（工作流）",
       "version": "1.0.0",
       "kind": "workflow",
-      "summary": "MOSS-Image 8/12/50 步与 int8/bf16 精度变体；含档位、精度与旧模型 id 兼容。",
+      "summary": "二次元生图神器",
       "description": "MOSS-Image 工作流插件：携带 8/12/50 步档位、int8/bf16 精度变体与档位/精度设置区段，并兼容旧模型 id。",
       "author": {
         "name": "无界工作台"
@@ -111,7 +111,7 @@
       "name": "Krea2（工作流）",
       "version": "1.0.0",
       "kind": "workflow",
-      "summary": "Krea2 Turbo / 四视图工作流；官方 FP8/INT8 底模，含生成档位与 SelfLift 生成加速。",
+      "summary": "全能选手，但速度较慢，画面艺术感极强，开源生图模型的质量天花板",
       "description": "Krea2 工作流插件：携带 Turbo/四视图工作流、官方 FP8/INT8 底模、生成档位与 SelfLift 生成加速设置。",
       "author": {
         "name": "无界工作台"
@@ -165,7 +165,7 @@
       "name": "Qwen Image 2.1（工作流）",
       "version": "1.0.0",
       "kind": "workflow",
-      "summary": "Qwen Image 2.1 文生图、编辑、局部重绘、扩图、元素移除与多角度工作流。",
+      "summary": "开源最强图片编辑模型之一，但生图能力较弱。",
       "description": "Qwen Image 2.1 工作流插件：携带文生图、编辑、局部重绘、扩图、元素移除与多角度工作流，保留原模式/参考分辨率/透明背景 UI 与执行顺序。",
       "author": {
         "name": "无界工作台"
@@ -221,7 +221,7 @@
       "name": "H3 视频（工作流）",
       "version": "1.0.0",
       "kind": "workflow",
-      "summary": "H3 正式视频（VDN/无VDN）、Viggle Remake 与 HyperFlow。",
+      "summary": "生视频的基础模型及工作流",
       "description": "H3 视频工作流插件：携带正式视频（VDN/无 VDN）、Viggle Remake 与 HyperFlow 工作流，以及帧数、首尾帧、多参和参考加速等网关执行逻辑；极速草稿由独立插件提供。",
       "author": {
         "name": "无界工作台"
@@ -281,7 +281,7 @@
       "name": "H3-Image（工作流）",
       "version": "1.0.0",
       "kind": "workflow",
-      "summary": "MiniMax H3-Image 文生图与编辑工作流。",
+      "summary": "原生16mp超清大图，中等的生图速度，上等的生图质量，兼顾生图和图片编辑。",
       "description": "H3-Image 工作流插件：携带 MiniMax H3-Image 文生图与编辑工作流定义、默认参数和模型别名。",
       "author": {
         "name": "无界工作台"
@@ -330,7 +330,7 @@
       "name": "超分（工作流）",
       "version": "1.0.0",
       "kind": "workflow",
-      "summary": "ESRGAN / SeedVR2 / RelayVSR 图像与视频超分工作流。",
+      "summary": "将视频和图片变得高清",
       "description": "超分工作流插件：携带 ESRGAN / SeedVR2 / RelayVSR 图像与视频超分工作流，供图片/视频超分工具调用。",
       "author": {
         "name": "无界工作台"
@@ -378,9 +378,9 @@
     {
       "id": "image-toolkit",
       "name": "图片便捷工具包",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "kind": "feature",
-      "summary": "图片卡快捷工具：反推提示词、镜头角度、四视图、裁切、放大、AI 超分；图片对比在多选工具包。",
+      "summary": "便捷的生图工具栏，包括角度转换，四视图，裁切，放大，超分等功能的综合插件包。",
       "description": "图片便捷工具包把反推提示词、镜头角度、四视图、裁切、放大和 AI 超分注册为图片卡原有快捷工具。反推支持本地/云端二选一，选择后直接创建一张连接到图片的中文文本卡。位置、图标、文案和「配置快捷工具」保持一致。图片对比由多选工具包提供。",
       "author": {
         "name": "无界工作台"
@@ -398,7 +398,9 @@
         "超分",
         "反推"
       ],
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/image-toolkit.js"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -414,11 +416,11 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.2 · 反推提示词迁入图片工具包：本地/云端二选一，单张文本卡直接连图并写入中文结果；弹层锚定按钮，外部点击/Esc 关闭；不再写 caption 预览字段避免重复显示。\n1.0.1 · 图片对比移交多选工具包，图片工具包只保留镜头角度、四视图、裁切、放大与 AI 超分。\n1.0.0 · 图片卡工具条直接提供镜头角度、四视图、对比、裁切、放大与 AI 超分。",
+      "changelog": "1.0.4 · 多角度弹层：预览限高/内容可滚/生成按钮常驻改用内联样式（修复拆仓后任意值 Tailwind 类未被宿主生成导致预览高度塌 0）。\n1.0.3 · 反推区 UX：去掉第二个「生成」形按钮（退出反推改为图标）；反推模型改为就地下拉（本地 Qwen3.5-9B / 云端当前配置模型），选中即写回，不再跳设置。\n1.0.2 · 反推提示词迁入图片工具包：本地/云端二选一，单张文本卡直接连图并写入中文结果；弹层锚定按钮，外部点击/Esc 关闭；不再写 caption 预览字段避免重复显示。\n1.0.1 · 图片对比移交多选工具包，图片工具包只保留镜头角度、四视图、裁切、放大与 AI 超分。\n1.0.0 · 图片卡工具条直接提供镜头角度、四视图、对比、裁切、放大与 AI 超分。",
       "publishedAt": "2026-11-19T12:00:00.000Z",
-      "updatedAt": "2026-11-24T05:52:14Z",
+      "updatedAt": "2026-12-01T20:00:00.000Z",
       "format": "module",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/image-toolkit.js",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/image-toolkit.js",
       "resources": [
         "krea2-four-view",
         "krea2_edit_node",
@@ -445,7 +447,7 @@
       "name": "视频便捷工具包",
       "version": "1.2.0",
       "kind": "feature",
-      "summary": "视频卡悬浮栏：视频编辑、RIFE 插帧 2×、视频超分；首尾帧/当前帧在右键菜单；多参生视频参考加速。",
+      "summary": "便捷的生视频工具栏，包括视频编辑能力，插帧，提取首尾帧或关键帧，多参生视频加速等功能的综合插件包。",
       "description": "视频便捷工具包把视频编辑、RIFE 插帧 2× 和视频超分注册到视频卡原有悬浮快捷栏的对应位置；首帧/尾帧/当前帧注册到视频卡右键菜单；多参生视频的参考加速由本插件注册，开关在设置→偏好设置的原有「参考加速」位置。顺序、图标、文案和触发方式与原版一致。",
       "author": {
         "name": "无界工作台"
@@ -463,7 +465,9 @@
         "视频编辑",
         "参考加速"
       ],
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-1.2.0.zip"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -481,9 +485,9 @@
       },
       "changelog": "1.2.0 · 多参生视频参考加速迁入；开关放回设置→偏好设置原位置。\n1.1.1 · 恢复视频编辑弹窗；极速草稿拆分为独立插件。",
       "publishedAt": "2026-11-19T12:00:00.000Z",
-      "updatedAt": "2026-11-21T16:05:00.000Z",
+      "updatedAt": "2026-12-01T20:00:00.000Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-1.2.0.zip",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/video-toolkit-1.2.0.zip",
       "sha256": "0380a07595cf7b5dbfa7dd0c413ed1207fb5aefa548bd87f4296293e25764f44",
       "resources": [
         "upscale",
@@ -502,7 +506,7 @@
       "name": "极速草稿",
       "version": "1.2.2",
       "kind": "feature",
-      "summary": "视频卡极速草稿：pi-H3 FL2VA 融合链，文生/首尾帧/图片多参，480P，时长跟随主卡，底模跟随主卡。",
+      "summary": "提供极速的生视频草稿功能",
       "description": "独立的视频草稿插件：按主卡模式生成 480P 草稿卡；支持文生、首尾帧、图片多参；pi-H3 4步 DWD + SelfLift 2+2 + Spark warmup=0；草稿时长跟随主卡设置；底模与主卡同步，不切换模型。",
       "author": {
         "name": "无界工作台"
@@ -550,7 +554,7 @@
       "name": "提示词优化与反推",
       "version": "1.0.1",
       "kind": "mixed",
-      "summary": "图片/视频提示词优化与文本面板反推引擎，本地与云端双引擎，附带 h3-prompt-writing skill。",
+      "summary": "根据图片反推提示词，或在生图生视频前进行提示词优化。",
       "description": "提示词优化与文本面板反推引擎插件：图片卡「优化提示词」、视频卡「H3 优化」与反推引擎选择；本地（imagePe / TE_MAN / Qwen3.5-9B）与云端（OpenAI 兼容）双引擎；随插件附带 h3-prompt-writing skill 与 3 个提示词工作流模板。图片工具条的反推入口由图片便捷工具包提供。",
       "author": {
         "name": "无界工作台"
@@ -600,9 +604,9 @@
     {
       "id": "selection-toolkit",
       "name": "多选工具包",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "kind": "feature",
-      "summary": "多选工具条的批量下载、同步播放与图片对比（原位置、原顺序）。",
+      "summary": "提供图片对比，和视频的同时播放功能",
       "description": "把原版多选工具条的批量下载、同步播放与图片对比插件化：位置、图标、文案、顺序与原版一致；对比支持滚轮放大，原比例是最小比例。",
       "author": {
         "name": "无界工作台"
@@ -619,7 +623,9 @@
         "滚轮放大",
         "多选"
       ],
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/selection-toolkit.js"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -633,18 +639,18 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.1.1 · 修复对比弹窗滚轮未绑定：舞台节点挂载后再监听 wheel，1×–8× 正常。\n1.1.0 · 图片对比迁入多选工具包；对比弹窗支持滚轮放大，1× 为最小比例。\n1.0.0 · 批量下载与同步播放改为插件贡献，行为不变。",
+      "changelog": "1.2.0 · 多选 gate 改为媒体能力判断：自由卡（图片）可参与对比与批量下载。\n1.1.1 · 修复对比弹窗滚轮未绑定：舞台节点挂载后再监听 wheel，1×–8× 正常。\n1.1.0 · 图片对比迁入多选工具包；对比弹窗支持滚轮放大，1× 为最小比例。\n1.0.0 · 批量下载与同步播放改为插件贡献，行为不变。",
       "publishedAt": "2026-11-19T15:40:00.000Z",
-      "updatedAt": "2026-11-23T14:48:00.000Z",
+      "updatedAt": "2026-12-01T20:00:00.000Z",
       "format": "module",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/selection-toolkit.js"
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/selection-toolkit.js"
     },
     {
       "id": "free-card",
       "name": "自由卡片",
-      "version": "1.0.0",
+      "version": "1.1.1",
       "kind": "feature",
-      "summary": "绑定 ComfyUI 工作流的自由卡片：工作流库、参考图、参数与生成。",
+      "summary": "可自由载入非官方工作流，并可在画布对自选工作流进行参数调整。",
       "description": "自由卡片插件包含节点、卡片面板、画布侧栏工作流库与网关工作流管理：从 ComfyUI 工作流目录导入、同步、归档、打开编辑，并按卡片参数发起图片/视频生成。",
       "author": {
         "name": "无界工作台"
@@ -660,7 +666,9 @@
         "工作流",
         "生成"
       ],
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/free-card-1.1.1.zip"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -675,19 +683,19 @@
         "storage": "plugin",
         "fs": "plugin"
       },
-      "changelog": "1.0.0 — 自由卡片节点与工作流库插件化。",
+      "changelog": "1.1.1 — 面板文案改为符合生成规格：空白卡直接落本卡、有图后再生成才建子卡。\n1.1.0 — 自由卡成为官方图片卡超集：mediaKind 声明 + 官方图片内容/双击预览/图片工具/多图批量组/多选对比；工作流角标改为 overlay。\n1.0.0 — 自由卡片节点与工作流库插件化。",
       "publishedAt": "2026-11-19T15:40:00.000Z",
-      "updatedAt": "2026-11-19T15:40:00.000Z",
+      "updatedAt": "2026-12-01T20:00:00.000Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/free-card-1.0.0.zip",
-      "sha256": "9f8a7f1aee32d89aa8c71b45043180bc24d318bca1ce6eb8e2c589b70df8eb3b"
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/free-card-1.1.1.zip",
+      "sha256": "3393c0898dd4ead6ea18f2e2860806eb560460b295984ee52585961eb9db9367"
     },
     {
       "id": "generation-preview",
       "name": "生成预览",
       "version": "1.1.0",
       "kind": "feature",
-      "summary": "预览显示与开关迁入插件；网关 WebSocket 推送完成与输出资源。",
+      "summary": "在生成出成品的图片或视频前，提前看到生成效果，方便及时停止跑歪的生成，节省时间。",
       "description": "生成预览插件在网关侧为导入的 API 工作流注入 ModelPreviewOverrideKJ 预览节点；前端通过节点覆盖层显示当前图片/视频槽位的采样预览，图像/视频预览开关也在插件设置中。已完成迁移到 WebSocket 推送，history 仅作 2s 兜底。",
       "author": {
         "name": "无界工作台"
@@ -732,9 +740,9 @@
     {
       "id": "model3d",
       "name": "3D 模型与场景",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kind": "feature",
-      "summary": "图片转 3D 场景：H3-Image 全景扩图 + Qwen 接缝修复。",
+      "summary": "一键图片转3D场景",
       "description": "3D 场景插件：H3-Image 全景扩图 + Qwen 接缝修复。插件包含画布节点、工具条动作、设置页、资源检查页、侧栏与资源/工作流清单；模型权重通过资源中心按需安装。",
       "author": {
         "name": "无界工作台"
@@ -751,7 +759,9 @@
         "Qwen"
       ],
       "icon": "icons/model3d.svg",
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/model3d-1.1.0.zip"
+      ],
       "featured": true,
       "trust": "official",
       "engines": {
@@ -767,12 +777,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 官方 3D 场景插件；支持 H3-Image 全景 + Qwen 接缝，提供设置、资源检查、侧栏与 Alt+3 命令。",
+      "changelog": "1.1.0 · 摘除重复界面：设置弹窗不再有「3D」页签、资源检查页/侧栏/Alt+3 命令一并移除（资源统一走资源中心）；3D 节点、工具条、工作流与资源包能力不变。\n1.0.0 · 官方 3D 场景插件；支持 H3-Image 全景 + Qwen 接缝。",
       "publishedAt": "2026-11-19T08:00:00.000Z",
-      "updatedAt": "2026-11-19T08:30:00.000Z",
+      "updatedAt": "2026-12-01T20:00:00.000Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/model3d-1.0.0.zip",
-      "sha256": "091d18f1a133d569438001304e7f5fcc9036f683d1d3c67a63d478b907d4c12b",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/model3d-1.1.0.zip",
+      "sha256": "68c4d91e58a958034adcac1adfe881b29864f9f78a3f19cffe36fcc9cf4f0e5f",
       "resources": [
         "image3d-scene",
         "h3-image",
@@ -787,7 +797,7 @@
       "name": "中键手势操作",
       "version": "1.1.0",
       "kind": "feature",
-      "summary": "中键滑动留痕、划断连线、按顺序串联卡片、闭合三角/圆形快速建卡；中键平移改用平移工具。",
+      "summary": "丰富鼠标中键的功能，包括更便捷的创建/切断卡片连线，更便捷的召唤卡片等等，在一定程度上替代键盘，解放一只手。",
       "description": "画布中键手势插件：按住中键滑动显示光效轨迹；松手后划过的连线删除（Ctrl+Z 撤销）；从一张卡划到另一张卡按顺序连线，可串多张；闭合三角形创建图片卡、圆形创建视频卡；Esc 取消当前手势。中键不再平移画布，平移用平移工具或 Space+左键。",
       "author": {
         "name": "无界工作台"
@@ -828,7 +838,7 @@
       "name": "LoRA 叠层",
       "version": "1.1.0",
       "kind": "feature",
-      "summary": "独立的 LoRA 注入卡：最多叠加 10 个 LoRA 并分别调节强度，接到图片或视频节点前。",
+      "summary": "提供lora注入能力。",
       "description": "独立的 LoRA 注入卡：最多叠加 10 个 LoRA 并分别调节强度，接到图片或视频节点前。",
       "license": "MIT",
       "author": {
