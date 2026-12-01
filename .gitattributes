@@ -1,0 +1,5 @@
+*.js -text
+*.json -text
+*.md -text
+*.svg -text
+*.zip binary
