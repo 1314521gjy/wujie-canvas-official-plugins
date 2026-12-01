@@ -453,7 +453,8 @@
         "prompt_llama_node",
         "prompt_te_man"
       ],
-      "icon": "icons/image-toolkit.svg"
+      "icon": "icons/image-toolkit.svg",
+      "sha256": "00be06fff1a26a15b0bb98a2825d0fd0bc73f8755989cfec5324da8d1a741ebd"
     },
     {
       "id": "video-toolkit",
@@ -660,7 +661,8 @@
       "updatedAt": "2026-12-01T20:00:00.000Z",
       "format": "module",
       "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/selection-toolkit.js",
-      "icon": "icons/selection-toolkit.svg"
+      "icon": "icons/selection-toolkit.svg",
+      "sha256": "074cc1179d78b97e4e726acfa81e624d863eabfd4709e3d9393d649c14a75e1a"
     },
     {
       "id": "free-card",
@@ -851,7 +853,8 @@
       "updatedAt": "2026-11-25T16:10:00.000Z",
       "format": "module",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/right-click-gestures.js",
-      "icon": "icons/right-click-gestures.svg"
+      "icon": "icons/right-click-gestures.svg",
+      "sha256": "96b73d3d94addd0cc46ded96f4de8e468ba7a094b5ad2772a8dbe92601418caf"
     },
     {
       "id": "comfyui-lora",
@@ -891,7 +894,8 @@
       "updatedAt": "2026-12-01T00:00:00.000Z",
       "format": "module",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/comfyui-lora.js",
-      "icon": "icons/comfyui-lora.svg"
+      "icon": "icons/comfyui-lora.svg",
+      "sha256": "4cc1dded0ef1fe3ee904b03ca3ea95a40bbabfd09499846be573e8d00f49aaea"
     }
   ]
 }
