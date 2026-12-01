@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T20:00:00.000Z",
+  "updatedAt": "2026-12-01T21:00:00.000Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -445,7 +445,7 @@
     {
       "id": "video-toolkit",
       "name": "视频便捷工具包",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "kind": "feature",
       "summary": "便捷的生视频工具栏，包括视频编辑能力，插帧，提取首尾帧或关键帧，多参生视频加速等功能的综合插件包。",
       "description": "视频便捷工具包把视频编辑、RIFE 插帧 2× 和视频超分注册到视频卡原有悬浮快捷栏的对应位置；首帧/尾帧/当前帧注册到视频卡右键菜单；多参生视频的参考加速由本插件注册，开关在设置→偏好设置的原有「参考加速」位置。顺序、图标、文案和触发方式与原版一致。",
@@ -466,7 +466,7 @@
         "参考加速"
       ],
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-1.2.0.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-1.2.1.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -483,12 +483,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.2.0 · 多参生视频参考加速迁入；开关放回设置→偏好设置原位置。\n1.1.1 · 恢复视频编辑弹窗；极速草稿拆分为独立插件。",
+      "changelog": "1.2.1 · 客户端产物随包更新：偏好设置「参考加速」下方显示功能说明「多参生视频加速」（index.js 同源重建，包内无源码）。\n1.2.0 · 多参生视频参考加速迁入；开关放回设置→偏好设置原位置。\n1.1.1 · 恢复视频编辑弹窗；极速草稿拆分为独立插件。",
       "publishedAt": "2026-11-19T12:00:00.000Z",
-      "updatedAt": "2026-12-01T20:00:00.000Z",
+      "updatedAt": "2026-12-01T21:00:00.000Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/video-toolkit-1.2.0.zip",
-      "sha256": "0380a07595cf7b5dbfa7dd0c413ed1207fb5aefa548bd87f4296293e25764f44",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/video-toolkit-1.2.1.zip",
+      "sha256": "106904c5ef5fbb133755b2852fad1bea89e19256d9fe05b0c746eb465f14cf6d",
       "resources": [
         "upscale",
         "h3",
