@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-01T21:00:00.000Z",
+  "updatedAt": "2026-12-01T13:35:37.151Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -219,7 +219,7 @@
     {
       "id": "workflow-h3",
       "name": "H3 视频（工作流）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "workflow",
       "summary": "生视频的基础模型及工作流",
       "description": "H3 视频工作流插件：携带正式视频（VDN/无 VDN）、Viggle Remake 与 HyperFlow 工作流，以及帧数、首尾帧、多参和参考加速等网关执行逻辑；极速草稿由独立插件提供。",
@@ -239,7 +239,9 @@
         "多参"
       ],
       "icon": "icons/workflow-h3.svg",
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3-1.0.1.zip"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -255,12 +257,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 工作流与 H3/Viggle 执行链迁入插件卡；制备帧、swap-chain 与插帧路由随插件。",
+      "changelog": "1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流与 H3/Viggle 执行链迁入插件卡；制备帧、swap-chain 与插帧路由随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-11-21T10:30:00.000Z",
+      "updatedAt": "2026-12-01T13:35:37.151Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3-1.0.0.zip",
-      "sha256": "278eed3c6b93ba9531b7540a51823bbaedd8e39b96198168563cddf0aa70045d",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-h3-1.0.1.zip",
+      "sha256": "c6603ce8fe2236fbdc0f73f97675a84e7572af431d0eb157dea90d00d0b09ba8",
       "resources": [
         "h3",
         "viggle",
