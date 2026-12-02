@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-02T03:23:08.421Z",
+  "updatedAt": "2026-12-02T03:23:16.382Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -519,7 +519,7 @@
     {
       "id": "video-toolkit-draft",
       "name": "极速草稿",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "kind": "feature",
       "summary": "提供极速的生视频草稿功能",
       "description": "独立的视频草稿插件：按主卡模式生成 480P 草稿卡；支持文生、首尾帧、图片多参；pi-H3 4步 DWD + SelfLift 2+2 + Spark warmup=0；草稿时长跟随主卡设置；底模与主卡同步，不切换模型。",
@@ -538,7 +538,9 @@
         "SelfLift",
         "DWD"
       ],
-      "mirrors": [],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-draft-1.2.3.zip"
+      ],
       "featured": false,
       "trust": "official",
       "engines": {
@@ -554,12 +556,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.2.2 · 草稿时长改为跟随主卡设置，不再固定 5 秒。\n1.2.1 · 草稿生成接回网关采样预览与步数回调，草稿子卡显示实时预览。\n1.2.0 · 切换 pi-H3 FL2VA 融合链：文生/首尾帧/图片多参，4步 DWD + SelfLift 2+2 + Spark warmup=0，480P/5s；底模跟随主卡。\n1.0.0 · 从视频工具包拆出极速草稿。",
+      "changelog": "1.2.3 · 更新\n1.2.2 · 草稿时长改为跟随主卡设置，不再固定 5 秒。\n1.2.1 · 草稿生成接回网关采样预览与步数回调，草稿子卡显示实时预览。\n1.2.0 · 切换 pi-H3 FL2VA 融合链：文生/首尾帧/图片多参，4步 DWD + SelfLift 2+2 + Spark warmup=0，480P/5s；底模跟随主卡。\n1.0.0 · 从视频工具包拆出极速草稿。",
       "publishedAt": "2026-11-21T00:00:00.000Z",
-      "updatedAt": "2026-11-25T15:30:00.000Z",
+      "updatedAt": "2026-12-02T03:23:16.382Z",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-draft-1.2.2.zip",
-      "sha256": "f8ff38dd98f66735218b71644e481fa74b0226c2179ea7e9efc87fbea218a329",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/video-toolkit-draft-1.2.3.zip",
+      "sha256": "869b7649aab11035d7f56d08c2dec6b0f0d7f0989d98fb3b4e50284548904528",
       "resources": [
         "h3-fused-draft"
       ],
