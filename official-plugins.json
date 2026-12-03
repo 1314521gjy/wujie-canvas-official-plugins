@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-03T16:22:58.395Z",
+  "updatedAt": "2026-12-03T17:56:16.766Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -960,6 +960,59 @@
         "ultimate_sd_upscale_node",
         "lockpixel_node"
       ]
+    },
+    {
+      "id": "yuzhou-pose",
+      "name": "AI 换姿势",
+      "version": "1.0.0",
+      "kind": "feature",
+      "format": "package",
+      "url": "https://37nje66qmmbioo8zwi0.traesite.cn/packages/yuzhou-pose-1.0.0.bin",
+      "sha256": "f0c286c6bd140a35c2b24c0f48b2b434cc67850c07affa43639d82769b2ee7d9",
+      "author": {
+        "name": "玉米粥吖",
+        "url": "https://gitee.com/ym2j"
+      },
+      "homepage": "https://gitee.com/ym2j",
+      "icon": "https://37nje66qmmbioo8zwi0.traesite.cn/icons/yuzhou-pose.svg",
+      "engines": {
+        "canvas": ">=0.24",
+        "gateway": ">=0.24"
+      },
+      "permissions": {
+        "network": [
+          "gateway"
+        ],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "none"
+      },
+      "changelog": "1.0.0 · 首个版本：928 个预置姿势、骨架编辑器、视频抽帧、姿势拼版、DWPose/SDPose 识别、三/四/六视图与固定版式角色设计稿、白底/头摆正/高清面部、角色一致性 LoRA。",
+      "license": "MIT",
+      "trust": "community",
+      "summary": "928 个预置姿势、骨架编辑与三/四/六视图角色设计稿，保持人物外观一致。",
+      "description": "AI 换姿势：928 个预置姿势与骨架编辑器，支持视频动作提取、参考图自动识别（DWPose/SDPose）、姿势拼版、三视图/四视图/六视图/固定版式角色设计稿；内置白底、头摆正、高清面部与角色一致性 LoRA。",
+      "categories": [
+        "功能",
+        "图像"
+      ],
+      "tags": [
+        "换姿势",
+        "姿势库",
+        "三视图",
+        "角色设定"
+      ],
+      "screenshots": [
+        "https://37nje66qmmbioo8zwi0.traesite.cn/screenshots/yuzhou-pose-1.png",
+        "https://37nje66qmmbioo8zwi0.traesite.cn/screenshots/yuzhou-pose-2.png",
+        "https://37nje66qmmbioo8zwi0.traesite.cn/screenshots/yuzhou-pose-3.png"
+      ],
+      "mirrors": [
+        "https://37nje66qmmbioo8zwi0.traesite.cn/packages/yuzhou-pose-1.0.0.bin"
+      ],
+      "featured": false,
+      "publishedAt": "2026-12-03T17:56:16.766Z",
+      "updatedAt": "2026-12-03T17:56:16.766Z"
     }
   ]
 }
