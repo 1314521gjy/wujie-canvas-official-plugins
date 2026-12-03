@@ -26,3 +26,4 @@
 | model3d | 3D 模型与场景 | 1.0.0 | package | packages/model3d-1.0.0.zip | 091d18f1a133d569438001304e7f5fcc9036f683d1d3c67a63d478b907d4c12b | `plugins/canvas/model3d/` + `comfyui-gateway/plugins/model3d/` |
 | right-click-gestures | 中键手势操作 | 1.1.0 | module | right-click-gestures.js | 96b73d3d94addd0cc46ded96f4de8e468ba7a094b5ad2772a8dbe92601418caf | `plugins/canvas/right-click-gestures/` |
 | comfyui-lora | LoRA 叠层 | 1.1.0 | module | comfyui-lora.js | 4cc1dded0ef1fe3ee904b03ca3ea95a40bbabfd09499846be573e8d00f49aaea | `plugins/canvas/comfyui-lora/` |
+| dressup | 换装台 | 1.0.0 | package | packages/dressup-1.0.0.zip | bf47fa0003cee6cda69a774d0478b3354b9a58f5973ac7b67c3e325bb9fee5e0 | `plugins/canvas/dressup/` + `comfyui-gateway/plugins/dressup/` |

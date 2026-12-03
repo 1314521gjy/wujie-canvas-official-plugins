@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-03T07:00:11.769Z",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -898,6 +898,66 @@
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/comfyui-lora.js",
       "icon": "icons/comfyui-lora.svg",
       "sha256": "4cc1dded0ef1fe3ee904b03ca3ea95a40bbabfd09499846be573e8d00f49aaea"
+    },
+    {
+      "id": "dressup",
+      "name": "换装台",
+      "version": "1.0.0",
+      "kind": "mixed",
+      "summary": "女娲造人",
+      "description": "女娲造人",
+      "author": {
+        "name": "无界工作台"
+      },
+      "license": "MIT",
+      "categories": [
+        "工具",
+        "画布"
+      ],
+      "tags": [
+        "换装",
+        "白膜编辑",
+        "图片换装",
+        "Qwen 2.1",
+        "多参考",
+        "人像"
+      ],
+      "icon": "icons/dressup.svg",
+      "mirrors": [],
+      "featured": false,
+      "trust": "official",
+      "engines": {
+        "canvas": ">=0.24",
+        "gateway": ">=0.24",
+        "comfyui": ">=0.44"
+      },
+      "permissions": {
+        "network": [
+          "gateway"
+        ],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "read"
+      },
+      "changelog": "",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T00:00:00.000Z",
+      "format": "package",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/dressup-1.0.0.zip",
+      "sha256": "bf47fa0003cee6cda69a774d0478b3354b9a58f5973ac7b67c3e325bb9fee5e0",
+      "resources": [
+        "qwen_image_2.1_turbo_int8_convrot",
+        "qwen3vl_8b_int8_convrot",
+        "qwen_image_2.1_vae_bf16",
+        "qwen21_consistency_lora",
+        "z_image_turbo_bf16",
+        "qwen_3_4b",
+        "ae",
+        "kjnodes",
+        "OmniSR_X4_DIV2K",
+        "ultimate_sd_upscale_node",
+        "lockpixel_node"
+      ]
     }
   ]
 }
