@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-03T17:56:16.766Z",
+  "updatedAt": "2026-12-04T03:01:28.898Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -902,7 +902,7 @@
     {
       "id": "dressup",
       "name": "换装台",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "mixed",
       "summary": "女娲造人",
       "description": "女娲造人",
@@ -924,7 +924,7 @@
       ],
       "icon": "icons/dressup.svg",
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/dressup-1.0.0.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/dressup-1.0.1.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -941,12 +941,12 @@
         "storage": "plugin",
         "fs": "read"
       },
-      "changelog": "1.0.0 · 首发：白膜编辑 / 图片换装双模式；快速 / 质量 / 增强三档（Z-Image 二采 + OmniSR 放大）；留空槽位不参与修改；结果续做；日夜切换；素材库魔搭按需下载。",
+      "changelog": "1.0.1 · 修复中文文件名上传后生成 ENOENT\n1.0.0 · 首发：白膜编辑 / 图片换装双模式；快速 / 质量 / 增强三档（Z-Image 二采 + OmniSR 放大）；留空槽位不参与修改；结果续做；日夜切换；素材库魔搭按需下载。",
       "publishedAt": "2026-12-04T00:00:00.000Z",
-      "updatedAt": "2026-12-03T16:22:58.395Z",
+      "updatedAt": "2026-12-04T03:01:28.898Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/dressup-1.0.0.zip",
-      "sha256": "bf47fa0003cee6cda69a774d0478b3354b9a58f5973ac7b67c3e325bb9fee5e0",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/dressup-1.0.1.zip",
+      "sha256": "b04c337c49c07285f9a7f0a9f6eef91e24c54f85e3451ed84dd1bc141ad038c9",
       "resources": [
         "qwen_image_2.1_turbo_int8_convrot",
         "qwen3vl_8b_int8_convrot",
