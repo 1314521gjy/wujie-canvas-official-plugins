@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-04T03:01:28.898Z",
+  "updatedAt": "2026-12-04T03:07:39.380Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -964,11 +964,11 @@
     {
       "id": "yuzhou-pose",
       "name": "AI 换姿势",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "feature",
       "format": "package",
-      "url": "https://37nje66qmmbioo8zwi0.traesite.cn/packages/yuzhou-pose-1.0.0.bin",
-      "sha256": "f0c286c6bd140a35c2b24c0f48b2b434cc67850c07affa43639d82769b2ee7d9",
+      "url": "https://37nje66qmmbioo8zwi0.traesite.cn/packages/yuzhou-pose-1.0.1.bin",
+      "sha256": "6a9a3381f97c00d31dbe71d9ded5f78095a623c4eed4a3ef9b7113fc5a6e65bb",
       "author": {
         "name": "玉米粥吖",
         "url": "https://gitee.com/ym2j"
@@ -987,7 +987,7 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 首个版本：928 个预置姿势、骨架编辑器、视频抽帧、姿势拼版、DWPose/SDPose 识别、三/四/六视图与固定版式角色设计稿、白底/头摆正/高清面部、角色一致性 LoRA。",
+      "changelog": "1.0.1 · 修复姿势库缩略图的多余手、多余手臂与误生成长发；精灵图改为按编号对齐，修复 500 号以后缩略图错位；增强白模生成约束，自定义姿势说明与参考图可编辑。",
       "license": "MIT",
       "trust": "community",
       "summary": "928 个预置姿势、骨架编辑与三/四/六视图角色设计稿，保持人物外观一致。",
@@ -1008,11 +1008,11 @@
         "https://37nje66qmmbioo8zwi0.traesite.cn/screenshots/yuzhou-pose-3.png"
       ],
       "mirrors": [
-        "https://37nje66qmmbioo8zwi0.traesite.cn/packages/yuzhou-pose-1.0.0.bin"
+        "https://37nje66qmmbioo8zwi0.traesite.cn/packages/yuzhou-pose-1.0.1.bin"
       ],
       "featured": false,
       "publishedAt": "2026-12-03T17:56:16.766Z",
-      "updatedAt": "2026-12-03T17:56:16.766Z"
+      "updatedAt": "2026-12-04T03:07:39.380Z"
     }
   ]
 }
