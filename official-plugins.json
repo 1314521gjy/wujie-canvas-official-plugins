@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-05T16:01:27.480Z",
+  "updatedAt": "2026-12-05T16:28:16.949Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1229,11 +1229,11 @@
     {
       "id": "taiyang-prompt",
       "name": "太阳提示词",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "feature",
       "format": "package",
-      "url": "https://taiyang-prompt.app.workbuddy.host/taiyang-prompt-1.0.0.zip?sharecode=PBVYJ6HEMY",
-      "sha256": "9441c735bff10f52a1e0c6b135843f7fd9fee9eee051dbfc9f55d9e910236310",
+      "url": "https://taiyang-prompt.app.workbuddy.host/taiyang-prompt-1.0.1.zip?sharecode=PBVYJ6HEMY",
+      "sha256": "29717727f1caa4be00776677fb44bf3ee37236596ee4cc8972f9d1fc670730a3",
       "author": {
         "name": "圆圆子",
         "url": "https://taiyang-prompt.app.workbuddy.host/?sharecode=PBVYJ6HEMY"
@@ -1252,14 +1252,26 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 首个稳定版：七模式一张卡、多选折叠、单选下拉、权重滑块、随机置顶、深浅色自动跟随、参数净化",
+      "changelog": "1.0.1 · 「权威摄影」更名为「女性摄影」；设置页/README/下载页/市场简介加入免责声明；补简介与标签",
       "license": "MIT",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-05T16:01:27.480Z",
-      "updatedAt": "2026-12-05T16:01:27.480Z",
+      "updatedAt": "2026-12-05T16:28:16.949Z",
       "resources": [],
-      "resourcesSource": "none"
+      "resourcesSource": "none",
+      "summary": "把 ComfyUI 太阳（TaiYang）提示词节点接进画布：七模式一键出词（女性/男性摄影等）",
+      "description": "七种提示词模式（整句词库 / Krea2 卡池 / 摄影搭配 / 穿搭预设 / 女性摄影 / 男性摄影 / 19+ 自选）做成画布卡片：卡面选模式一键出词，侧面板按分组调参，结果可复制或落成画布文本节点。词库与成句规则全部走本机 ComfyUI-PromptSelector 节点包，插件不含任何词表。支持深浅色自动跟随、多选折叠、单选下拉、权重滑块。\n\n免责声明：本插件仅提供提示词文本拼装与画布集成能力，不生成、不存储、不传播任何图像内容；使用者须自行确保使用场景与生成内容符合所在地区法律法规，严禁用于任何违法用途；因使用本插件及其生成内容所产生的一切后果，由使用者自行承担，与作者无关。",
+      "categories": [
+        "画布",
+        "提示词",
+        "ComfyUI"
+      ],
+      "tags": [
+        "画布",
+        "提示词",
+        "ComfyUI"
+      ]
     }
   ]
 }
