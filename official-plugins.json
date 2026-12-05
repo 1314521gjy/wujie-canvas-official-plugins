@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-05T03:02:13.950Z",
+  "updatedAt": "2026-12-05T03:02:38.698Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -169,7 +169,7 @@
     {
       "id": "workflow-qwen21",
       "name": "Qwen Image 2.1（工作流）",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "kind": "workflow",
       "summary": "开源最强图片编辑模型之一，但生图能力较弱。",
       "description": "Qwen Image 2.1 工作流插件：携带文生图、编辑、局部重绘、扩图、元素移除与多角度工作流，保留原模式/参考分辨率/透明背景 UI 与执行顺序。",
@@ -190,7 +190,7 @@
       ],
       "icon": "icons/workflow-qwen21.svg",
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-qwen21-1.0.2.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-qwen21-1.0.3.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -207,12 +207,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.2 · 更新\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；混合档位设置区段与执行顺序随插件。",
+      "changelog": "1.0.3 · 1.0.3 · 修复模型路径写死本机目录导致别人机器识别不到（Value not in list）\n1.0.2 · 更新\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；混合档位设置区段与执行顺序随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-12-02T03:39:19.053Z",
+      "updatedAt": "2026-12-05T03:02:38.698Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-qwen21-1.0.2.zip",
-      "sha256": "54b2efdb35c161e671d287b1510c0d214d1c33f3b39fcd44865325e6739097fe",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-qwen21-1.0.3.zip",
+      "sha256": "b83fdfba3f5ced4ad58108a2d2e2eff10e92b958b68a1d70d5b9e4650191b52a",
       "resources": [
         "qwen21",
         "qwenmultiangle",
