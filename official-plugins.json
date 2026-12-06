@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-05T16:28:16.949Z",
+  "updatedAt": "2026-12-06T03:39:27.388Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -169,7 +169,7 @@
     {
       "id": "workflow-qwen21",
       "name": "Qwen Image 2.1（工作流）",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "kind": "workflow",
       "summary": "开源最强图片编辑模型之一，但生图能力较弱。",
       "description": "Qwen Image 2.1 工作流插件：携带文生图、编辑、局部重绘、扩图、元素移除与多角度工作流，保留原模式/参考分辨率/透明背景 UI 与执行顺序。",
@@ -190,7 +190,7 @@
       ],
       "icon": "icons/workflow-qwen21.svg",
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-qwen21-1.0.4.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-qwen21-1.0.5.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -207,12 +207,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.4 · 更新\n1.0.3 · 1.0.3 · 修复模型路径写死本机目录导致别人机器识别不到（Value not in list）\n1.0.2 · 更新\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；混合档位设置区段与执行顺序随插件。",
+      "changelog": "1.0.5 · 修复文生图「质量/极致」档二采不看提示词、最终图被二采结果顶替\n1.0.4 · 更新\n1.0.3 · 1.0.3 · 修复模型路径写死本机目录导致别人机器识别不到（Value not in list）\n1.0.2 · 更新\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；混合档位设置区段与执行顺序随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-12-05T03:52:48.521Z",
+      "updatedAt": "2026-12-06T03:35:36.211Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-qwen21-1.0.4.zip",
-      "sha256": "ff8f72930e6db1a707ed711c100e45b5923ac11b7983705efaca32eb33a2b7e6",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-qwen21-1.0.5.zip",
+      "sha256": "4e4f9ab63cb0682fc63865287e2b5106b63a1a7b4f4829702e20ad2dd8202e54",
       "resources": [
         "qwen21",
         "qwenmultiangle",
@@ -227,7 +227,7 @@
     {
       "id": "workflow-h3",
       "name": "H3 视频（工作流）",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "kind": "workflow",
       "summary": "生视频的基础模型及工作流",
       "description": "H3 视频工作流插件：携带正式视频（VDN/无 VDN）、Viggle Remake 与 HyperFlow 工作流，以及帧数、首尾帧、多参和参考加速等网关执行逻辑；极速草稿由独立插件提供。",
@@ -248,7 +248,7 @@
       ],
       "icon": "icons/workflow-h3.svg",
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3-1.0.2.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3-1.0.3.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -265,12 +265,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.2 · 修复 >8MiB 源视频上传后补帧/静音轨/画面归一被原片顶替（合成文件剥离 spoolPath）；补帧按实测帧数校验，不符显式 422 中文报错\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流与 H3/Viggle 执行链迁入插件卡；制备帧、swap-chain 与插帧路由随插件。",
+      "changelog": "1.0.3 · 修复 Viggle 视频编辑（pruned / Singularity）提示词不生效：补 NSFW 过滤节点并接回提示词\n1.0.2 · 修复 >8MiB 源视频上传后补帧/静音轨/画面归一被原片顶替（合成文件剥离 spoolPath）；补帧按实测帧数校验，不符显式 422 中文报错\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流与 H3/Viggle 执行链迁入插件卡；制备帧、swap-chain 与插帧路由随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-12-02T16:38:55.570Z",
+      "updatedAt": "2026-12-06T03:36:48.504Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-h3-1.0.2.zip",
-      "sha256": "4bc84e11837dda9d37b0180f5b40826397dbf49fcb19070bd632891f06bc23ea",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-h3-1.0.3.zip",
+      "sha256": "2e2cee423eb4cc6f474d1ee9d319de65794865eee74dccf28ea894d68e5c65b0",
       "resources": [
         "h3",
         "viggle",
