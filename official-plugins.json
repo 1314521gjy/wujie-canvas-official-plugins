@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-06T13:20:16.900Z",
+  "updatedAt": "2026-12-06T22:00:48.911Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1186,11 +1186,11 @@
     {
       "id": "ui-toolkit",
       "name": "界面增强",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "feature",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/ui-toolkit-1.0.0.zip",
-      "sha256": "68b5a48695f37661fc847ac73db2af2437050fd7532521b178235f29cb90c7d9",
+      "url": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/ui-toolkit-1.0.1.zip",
+      "sha256": "b3a3d20322580eca8dc7b95a73c6576c5e7cc37357dfdb036258ec4ba7a8453c",
       "author": {
         "name": "Duang",
         "url": "https://www.wujiehuabu.com/"
@@ -1206,12 +1206,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 首个公开版本：资产分组、图片卡尺寸、拖动吸附、对齐工具条",
+      "changelog": "1.0.1 · 修复增删资产时分组标题整体消失、需等数秒才恢复的问题",
       "license": "Apache-2.0",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-05T05:21:41.195Z",
-      "updatedAt": "2026-12-05T05:21:41.195Z",
+      "updatedAt": "2026-12-06T22:00:48.911Z",
       "resources": [],
       "resourcesSource": "none",
       "summary": "画布界面增强合集：资产分组、图片卡尺寸、拖动吸附、对齐工具条",
