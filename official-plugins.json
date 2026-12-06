@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-06T22:00:48.911Z",
+  "updatedAt": "2026-12-06T22:01:45.675Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1186,16 +1186,16 @@
     {
       "id": "ui-toolkit",
       "name": "界面增强",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "kind": "feature",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/ui-toolkit-1.0.1.zip",
-      "sha256": "b3a3d20322580eca8dc7b95a73c6576c5e7cc37357dfdb036258ec4ba7a8453c",
+      "url": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/ui-toolkit-1.0.2.zip",
+      "sha256": "33dc5d093bf813e8401e029a3da5bae102a2d9276b427201903871562ea50946",
       "author": {
         "name": "Duang",
         "url": "https://www.wujiehuabu.com/"
       },
-      "homepage": "https://www.modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit",
+      "homepage": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit",
       "icon": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/icon-512.png",
       "engines": {
         "canvas": ">=1.0.0"
@@ -1206,16 +1206,14 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.1 · 修复增删资产时分组标题整体消失、需等数秒才恢复的问题",
+      "changelog": "修复资产分组闪断：增删资产时分组标题不再清空重建，改为原地复用内容并在宿主重渲染的同一帧补回。",
       "license": "Apache-2.0",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-05T05:21:41.195Z",
-      "updatedAt": "2026-12-06T22:00:48.911Z",
+      "updatedAt": "2026-12-06T22:01:45.675Z",
       "resources": [],
       "resourcesSource": "none",
-      "summary": "画布界面增强合集：资产分组、图片卡尺寸、拖动吸附、对齐工具条",
-      "description": "画布界面增强合集：资产分组整理（分组/折叠/搜索/批量移入）、图片卡尺寸切换（小/中/大）、拖动实时磁吸与对齐参考线、多选对齐与等距分布（可整组撤销）。",
       "categories": [
         "功能",
         "画布"
