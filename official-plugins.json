@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-06T03:39:27.388Z",
+  "updatedAt": "2026-12-06T04:05:21.794Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -169,7 +169,7 @@
     {
       "id": "workflow-qwen21",
       "name": "Qwen Image 2.1（工作流）",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "kind": "workflow",
       "summary": "开源最强图片编辑模型之一，但生图能力较弱。",
       "description": "Qwen Image 2.1 工作流插件：携带文生图、编辑、局部重绘、扩图、元素移除与多角度工作流，保留原模式/参考分辨率/透明背景 UI 与执行顺序。",
@@ -190,7 +190,7 @@
       ],
       "icon": "icons/workflow-qwen21.svg",
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-qwen21-1.0.5.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-qwen21-1.0.6.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -207,12 +207,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.5 · 修复文生图「质量/极致」档二采不看提示词、最终图被二采结果顶替\n1.0.4 · 更新\n1.0.3 · 1.0.3 · 修复模型路径写死本机目录导致别人机器识别不到（Value not in list）\n1.0.2 · 更新\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；混合档位设置区段与执行顺序随插件。",
+      "changelog": "1.0.6 · 修复「自选替换」静默失效：别名按资源索引声明路径对齐，模型路径解析移到别名之后\n1.0.5 · 修复文生图「质量/极致」档二采不看提示词、最终图被二采结果顶替\n1.0.4 · 更新\n1.0.3 · 1.0.3 · 修复模型路径写死本机目录导致别人机器识别不到（Value not in list）\n1.0.2 · 更新\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流迁入插件卡；混合档位设置区段与执行顺序随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-12-06T03:35:36.211Z",
+      "updatedAt": "2026-12-06T04:05:21.794Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-qwen21-1.0.5.zip",
-      "sha256": "4e4f9ab63cb0682fc63865287e2b5106b63a1a7b4f4829702e20ad2dd8202e54",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-qwen21-1.0.6.zip",
+      "sha256": "0025aa820c35c72bcc487766a69159d5cb121596320d587d0b4ae035aa800738",
       "resources": [
         "qwen21",
         "qwenmultiangle",
