@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-07T04:51:38.977Z",
+  "updatedAt": "2026-12-07T10:00:10.020Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1186,11 +1186,11 @@
     {
       "id": "ui-toolkit",
       "name": "界面增强",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "kind": "feature",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/ui-toolkit-1.0.2.zip",
-      "sha256": "33dc5d093bf813e8401e029a3da5bae102a2d9276b427201903871562ea50946",
+      "url": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/ui-toolkit-1.0.3.zip",
+      "sha256": "512b172229d7dd7c9e00703f54861979ff1fb2c2fe19e88787240872ba101ae3",
       "author": {
         "name": "Duang",
         "url": "https://www.wujiehuabu.com/"
@@ -1206,14 +1206,16 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "修复资产分组闪断：增删资产时分组标题不再清空重建，改为原地复用内容并在宿主重渲染的同一帧补回。",
+      "changelog": "补齐市场条目说明；代码与 1.0.2 一致（1.0.2 修复资产分组闪断：分组标题原地复用、宿主重渲染同帧补回）。",
       "license": "Apache-2.0",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-05T05:21:41.195Z",
-      "updatedAt": "2026-12-06T22:01:45.675Z",
+      "updatedAt": "2026-12-07T10:00:10.020Z",
       "resources": [],
       "resourcesSource": "none",
+      "summary": "画布界面增强：资产分组、图片卡尺寸、拖动磁吸、多选对齐。",
+      "description": "画布界面增强合集：资产分组整理（分组/折叠/搜索/批量移入）、图片卡尺寸切换（小/中/大）、拖动实时磁吸与对齐参考线、多选对齐与等距分布（可整组撤销）。",
       "categories": [
         "功能",
         "画布"
