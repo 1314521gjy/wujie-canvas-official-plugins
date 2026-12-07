@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-07T16:18:38.236Z",
+  "updatedAt": "2026-12-07T16:42:39.572Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1425,7 +1425,7 @@
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-07T13:54:06.373Z",
-      "updatedAt": "2026-12-07T16:18:38.236Z",
+      "updatedAt": "2026-12-07T16:42:39.572Z",
       "resources": [
         "h3_yzjin_unet",
         "h3_yzjin_clip",
@@ -1447,13 +1447,11 @@
       "summary": "B 站 UP 主 YZ 金鱼 原作 H3 终极篇 v2 工作流的画布适配版：文生 / 首尾帧 / 多参，两阶段精修，内置武打 Lora 套装。",
       "description": "B 站 UP 主 YZ 金鱼 原作工作流的画布适配版：MiniMax-H3 终极篇 v2，文生 / 首尾帧 / 多参三模式，两阶段精修，内置武打 Lora 套装开关。",
       "categories": [
-        "图像",
-        "生成",
-        "编辑"
+        "视频",
+        "生成"
       ],
       "taxonomyVersion": "2026-12-07.v1",
-      "categorySource": "auto",
-      "categoryReview": "auto"
+      "categorySource": "override"
     }
   ]
 }
