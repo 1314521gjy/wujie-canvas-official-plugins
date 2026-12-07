@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-07T16:00:40.297Z",
+  "updatedAt": "2026-12-07T16:18:38.236Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1396,11 +1396,11 @@
     {
       "id": "workflow-yzjin",
       "name": "YZ金鱼终极篇v2",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "kind": "workflow",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/xgxx666/wujie-canvas-plugins/resolve/master/workflow-yzjin-1.0.3.zip",
-      "sha256": "863e9c06e1266c27315b914438c8762e3a4c36f2781d3fe7556dee680d5a07cb",
+      "url": "https://modelscope.cn/datasets/xgxx666/wujie-canvas-plugins/resolve/master/workflow-yzjin-1.0.4.zip",
+      "sha256": "8919d0cf0c838ea3d2eddd3358c567ab64dc22716b49665e09e0181f0d8133a5",
       "author": {
         "name": "轩岗轩轩",
         "url": "https://modelscope.cn/profile/xgxx666"
@@ -1420,12 +1420,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "工作流原作：YZ金鱼（B站）。\n1.0.3 · 简介改为署名 B 站 UP主 YZ金鱼（去掉「迷你金鱼」拼词）；版本号与安装包名同步。\n1.0.2 · 修复：去掉调试日志写盘（不再向 D:/无限画布/ 写文件）；LoRA 套装入口改为选「金鱼打斗1-武打动作」，不再依赖占位文件；4 个打斗 LoRA 资源补 size；README 新增「所有数值怎么改」，写清一采分辨率 0.6 在画布面板哪里改；入口版本号统一。\n1.0.1 · 修正模型落点目录（diffusion_models / text_encoders / latent_upscale_models）；新增 15 项资源依赖声明（7 必需模型 + 4 可选打斗 LoRA + 4 自定义节点）；图标更新；README 补提示词格式规范与 LoRA 数值换算表。\n1.0.0 · 初版：金鱼终极篇 v2 接入画布，文生 / 首尾帧 / 多参三模式，打斗 LoRA 套装四合一。",
+      "changelog": "工作流原作：YZ金鱼（B站）。\n1.0.4 · 补市场卡片简介 summary 与详情 description，修复市场卡片无简介。\n1.0.3 · 简介改为署名 B 站 UP主 YZ金鱼（去掉「迷你金鱼」拼词）；版本号与安装包名同步。\n1.0.2 · 修复：去掉调试日志写盘（不再向 D:/无限画布/ 写文件）；LoRA 套装入口改为选「金鱼打斗1-武打动作」，不再依赖占位文件；4 个打斗 LoRA 资源补 size；README 新增「所有数值怎么改」，写清一采分辨率 0.6 在画布面板哪里改；入口版本号统一。\n1.0.1 · 修正模型落点目录（diffusion_models / text_encoders / latent_upscale_models）；新增 15 项资源依赖声明（7 必需模型 + 4 可选打斗 LoRA + 4 自定义节点）；图标更新；README 补提示词格式规范与 LoRA 数值换算表。\n1.0.0 · 初版：金鱼终极篇 v2 接入画布，文生 / 首尾帧 / 多参三模式，打斗 LoRA 套装四合一。",
       "license": "见插件清单与工作流来源",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-07T13:54:06.373Z",
-      "updatedAt": "2026-12-07T16:00:40.297Z",
+      "updatedAt": "2026-12-07T16:18:38.236Z",
       "resources": [
         "h3_yzjin_unet",
         "h3_yzjin_clip",
@@ -1444,6 +1444,7 @@
         "h3_yzjin_node_vhs"
       ],
       "resourcesSource": "payload",
+      "summary": "B 站 UP 主 YZ 金鱼 原作 H3 终极篇 v2 工作流的画布适配版：文生 / 首尾帧 / 多参，两阶段精修，内置武打 Lora 套装。",
       "description": "B 站 UP 主 YZ 金鱼 原作工作流的画布适配版：MiniMax-H3 终极篇 v2，文生 / 首尾帧 / 多参三模式，两阶段精修，内置武打 Lora 套装开关。",
       "categories": [
         "图像",
@@ -1452,7 +1453,7 @@
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "auto",
-      "categoryReview": "pending"
+      "categoryReview": "auto"
     }
   ]
 }
