@@ -21,8 +21,8 @@
       },
       "license": "见插件清单与工作流来源",
       "categories": [
-        "工作流",
-        "文生图"
+        "图像",
+        "生成"
       ],
       "tags": [
         "Z-Image",
@@ -56,7 +56,9 @@
       "sha256": "a5f3281ea9d4f7877fe773e9c54ce03d33f26dcfbde44ab5bd59b08cbd165485",
       "resources": [
         "zimage"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "workflow-moss",
@@ -70,8 +72,8 @@
       },
       "license": "见插件清单与工作流来源",
       "categories": [
-        "工作流",
-        "文生图"
+        "图像",
+        "生成"
       ],
       "tags": [
         "MOSS",
@@ -108,7 +110,9 @@
         "moss",
         "tespeed_moss",
         "kjnodes"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "workflow-krea2",
@@ -122,8 +126,8 @@
       },
       "license": "见插件清单与工作流来源",
       "categories": [
-        "工作流",
-        "文生图"
+        "图像",
+        "生成"
       ],
       "tags": [
         "Krea2",
@@ -164,7 +168,9 @@
         "krea2_promptstyler_node",
         "ultimate_sd_upscale_node",
         "kjnodes"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "workflow-qwen21",
@@ -178,13 +184,13 @@
       },
       "license": "见插件清单与工作流来源",
       "categories": [
-        "工作流",
-        "文生图"
+        "图像",
+        "生成",
+        "编辑"
       ],
       "tags": [
         "Qwen",
         "文生图",
-        "编辑",
         "局部重绘",
         "多角度"
       ],
@@ -222,7 +228,9 @@
         "goohai_tools",
         "layerstyle_node",
         "comfyroll_node"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "workflow-h3",
@@ -236,12 +244,11 @@
       },
       "license": "见插件清单与工作流来源",
       "categories": [
-        "工作流",
-        "视频"
+        "视频",
+        "生成"
       ],
       "tags": [
         "H3",
-        "视频",
         "Viggle",
         "HyperFlow",
         "多参"
@@ -284,7 +291,9 @@
         "h3_vhs_node",
         "kjnodes",
         "h3_vdn_node"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "workflow-h3image",
@@ -298,13 +307,13 @@
       },
       "license": "见插件清单与工作流来源",
       "categories": [
-        "工作流",
-        "文生图"
+        "图像",
+        "生成",
+        "编辑"
       ],
       "tags": [
         "H3-Image",
-        "文生图",
-        "编辑"
+        "文生图"
       ],
       "icon": "icons/workflow-h3image.svg",
       "mirrors": [
@@ -335,7 +344,9 @@
         "h3-image",
         "h3_realism_node",
         "h3_audio_t8_node"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "workflow-upscale",
@@ -349,8 +360,8 @@
       },
       "license": "见插件清单与工作流来源",
       "categories": [
-        "工作流",
-        "工具"
+        "图像",
+        "增强"
       ],
       "tags": [
         "超分",
@@ -385,7 +396,9 @@
         "upscale",
         "seedvr2_node",
         "h3_vhs_node"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "image-toolkit",
@@ -399,11 +412,11 @@
       },
       "license": "MIT",
       "categories": [
-        "图片",
-        "工具"
+        "图像",
+        "增强",
+        "分析"
       ],
       "tags": [
-        "图片",
         "角度",
         "四视图",
         "裁切",
@@ -454,7 +467,9 @@
         "prompt_te_man"
       ],
       "icon": "icons/image-toolkit.svg",
-      "sha256": "00be06fff1a26a15b0bb98a2825d0fd0bc73f8755989cfec5324da8d1a741ebd"
+      "sha256": "00be06fff1a26a15b0bb98a2825d0fd0bc73f8755989cfec5324da8d1a741ebd",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "video-toolkit",
@@ -469,14 +484,13 @@
       "license": "MIT",
       "categories": [
         "视频",
-        "工具"
+        "增强",
+        "编辑"
       ],
       "tags": [
-        "视频",
         "抽帧",
         "插帧",
         "超分",
-        "视频编辑",
         "参考加速"
       ],
       "mirrors": [
@@ -514,7 +528,9 @@
         "p_q_image_2.1_6_steps",
         "oldx_qwen21_character_replace"
       ],
-      "icon": "icons/video-toolkit.svg"
+      "icon": "icons/video-toolkit.svg",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "video-toolkit-draft",
@@ -529,10 +545,9 @@
       "license": "MIT",
       "categories": [
         "视频",
-        "工具"
+        "生成"
       ],
       "tags": [
-        "视频",
         "草稿",
         "pi-H3",
         "SelfLift",
@@ -565,13 +580,15 @@
       "resources": [
         "h3-fused-draft"
       ],
-      "icon": "icons/video-toolkit-draft.svg"
+      "icon": "icons/video-toolkit-draft.svg",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "prompt-toolkit",
       "name": "提示词优化与反推",
       "version": "1.0.1",
-      "kind": "mixed",
+      "kind": "feature",
       "summary": "根据图片反推提示词，或在生图生视频前进行提示词优化。",
       "description": "提示词优化与文本面板反推引擎插件：图片卡「优化提示词」、视频卡「H3 优化」与反推引擎选择；本地（imagePe / TE_MAN / Qwen3.5-9B）与云端（OpenAI 兼容）双引擎；随插件附带 h3-prompt-writing skill 与 3 个提示词工作流模板。图片工具条的反推入口由图片便捷工具包提供。",
       "author": {
@@ -579,11 +596,10 @@
       },
       "license": "MIT",
       "categories": [
-        "功能",
+        "文本",
         "提示词"
       ],
       "tags": [
-        "提示词",
         "优化",
         "反推",
         "H3",
@@ -618,7 +634,9 @@
         "prompt_llama_node",
         "prompt_te_man"
       ],
-      "icon": "icons/prompt-toolkit.svg"
+      "icon": "icons/prompt-toolkit.svg",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "selection-toolkit",
@@ -632,15 +650,14 @@
       },
       "license": "MIT",
       "categories": [
-        "工具",
-        "多选"
+        "画布效率",
+        "增强"
       ],
       "tags": [
         "批量下载",
         "同步播放",
         "图片对比",
-        "滚轮放大",
-        "多选"
+        "滚轮放大"
       ],
       "mirrors": [
         "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/selection-toolkit.js"
@@ -664,7 +681,9 @@
       "format": "module",
       "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/selection-toolkit.js",
       "icon": "icons/selection-toolkit.svg",
-      "sha256": "744e6f33d7f5a988b82a2e95301616c931bedd618a07010767257a31e607e16e"
+      "sha256": "744e6f33d7f5a988b82a2e95301616c931bedd618a07010767257a31e607e16e",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "free-card",
@@ -678,14 +697,12 @@
       },
       "license": "MIT",
       "categories": [
-        "卡片",
-        "工作流"
+        "画布效率",
+        "生成"
       ],
       "tags": [
         "自由卡片",
-        "ComfyUI",
-        "工作流",
-        "生成"
+        "ComfyUI"
       ],
       "mirrors": [
         "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/free-card-1.1.5.zip"
@@ -710,7 +727,9 @@
       "format": "package",
       "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/free-card-1.1.5.zip",
       "sha256": "5fe60d86895835228f781e209a6adc14faca299e531f9fc8c57b1ad8532658ad",
-      "icon": "icons/free-card.svg"
+      "icon": "icons/free-card.svg",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "generation-preview",
@@ -724,14 +743,11 @@
       },
       "license": "MIT",
       "categories": [
-        "工具",
-        "预览"
+        "画布效率",
+        "增强"
       ],
       "tags": [
-        "预览",
-        "工作流",
-        "H3",
-        "图像"
+        "H3"
       ],
       "mirrors": [],
       "featured": false,
@@ -758,7 +774,9 @@
         "kjnodes",
         "h3_tiny_vae"
       ],
-      "icon": "icons/generation-preview.svg"
+      "icon": "icons/generation-preview.svg",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "model3d",
@@ -773,10 +791,9 @@
       "license": "见插件清单与上游资源许可",
       "categories": [
         "3D",
-        "创作"
+        "生成"
       ],
       "tags": [
-        "3D",
         "全景",
         "H3-Image",
         "Qwen"
@@ -813,7 +830,9 @@
         "kjnodes",
         "goohai_tools",
         "te_speed_qwen_node"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "right-click-gestures",
@@ -827,14 +846,13 @@
       },
       "license": "MIT",
       "categories": [
-        "画布",
-        "效率"
+        "画布效率",
+        "增强"
       ],
       "tags": [
         "右键",
         "手势",
-        "连线",
-        "画布"
+        "连线"
       ],
       "mirrors": [],
       "featured": false,
@@ -856,7 +874,9 @@
       "format": "module",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/right-click-gestures.js",
       "icon": "icons/right-click-gestures.svg",
-      "sha256": "96b73d3d94addd0cc46ded96f4de8e468ba7a094b5ad2772a8dbe92601418caf"
+      "sha256": "96b73d3d94addd0cc46ded96f4de8e468ba7a094b5ad2772a8dbe92601418caf",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "comfyui-lora",
@@ -870,8 +890,8 @@
         "name": "无界工作台"
       },
       "categories": [
-        "画布",
-        "插件"
+        "模型集成",
+        "增强"
       ],
       "tags": [
         "LoRA 叠层"
@@ -897,13 +917,15 @@
       "format": "module",
       "url": "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/comfyui-lora.js",
       "icon": "icons/comfyui-lora.svg",
-      "sha256": "4cc1dded0ef1fe3ee904b03ca3ea95a40bbabfd09499846be573e8d00f49aaea"
+      "sha256": "4cc1dded0ef1fe3ee904b03ca3ea95a40bbabfd09499846be573e8d00f49aaea",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "dressup",
       "name": "换装台",
       "version": "1.0.2",
-      "kind": "mixed",
+      "kind": "feature",
       "summary": "女娲造人",
       "description": "女娲造人",
       "author": {
@@ -911,14 +933,13 @@
       },
       "license": "MIT",
       "categories": [
-        "工具",
-        "画布"
+        "图像",
+        "编辑"
       ],
       "tags": [
         "换装",
         "白膜编辑",
-        "图片换装",
-        "Qwen 2.1",
+        "Qwen",
         "多参考",
         "人像"
       ],
@@ -959,7 +980,9 @@
         "OmniSR_X4_DIV2K",
         "ultimate_sd_upscale_node",
         "lockpixel_node"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "yuzhou-pose",
@@ -993,8 +1016,8 @@
       "summary": "928 个预置姿势、骨架编辑与三/四/六视图角色设计稿，保持人物外观一致。",
       "description": "AI 换姿势：928 个预置姿势与骨架编辑器，支持视频动作提取、参考图自动识别（DWPose/SDPose）、姿势拼版、三视图/四视图/六视图/固定版式角色设计稿；内置白底、头摆正、高清面部与角色一致性 LoRA。",
       "categories": [
-        "功能",
-        "图像"
+        "图像",
+        "编辑"
       ],
       "tags": [
         "换姿势",
@@ -1131,7 +1154,9 @@
           ]
         }
       ],
-      "resourcesSource": "package"
+      "resourcesSource": "package",
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "flow-arrange",
@@ -1162,8 +1187,8 @@
       "summary": "流光线光柱 + 对齐吸附 + 卡片宫格整理，三合一",
       "description": "功能一：选中卡片后，关联连线上才有光柱，提供 8 种光柱风格、光柱总开关，可调周期与颜色。功能二：拖拽卡片时显示对齐参考线并吸附。功能三：选中两张以上卡片后，整理按列数 / 行数排成宫格，支持紧凑模式。单选时不显示。",
       "categories": [
-        "画布增强",
-        "排版"
+        "画布效率",
+        "排版布局"
       ],
       "tags": [
         "光柱",
@@ -1181,7 +1206,9 @@
       "updatedAt": "2026-12-05T03:21:07.796Z",
       "mirrors": [
         "https://flow-arrange.app.workbuddy.host/flow-arrange-1.0.0.zip?sharecode=UVMPXZW6F5"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "ui-toolkit",
@@ -1217,14 +1244,14 @@
       "summary": "画布界面增强：资产分组、图片卡尺寸、拖动磁吸、多选对齐。",
       "description": "画布界面增强合集：资产分组整理（分组/折叠/搜索/批量移入）、图片卡尺寸切换（小/中/大）、拖动实时磁吸与对齐参考线、多选对齐与等距分布（可整组撤销）。",
       "categories": [
-        "功能",
-        "画布"
+        "画布效率",
+        "增强"
       ],
       "tags": [
-        "画布",
-        "效率",
         "对齐"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "taiyang-prompt",
@@ -1263,15 +1290,14 @@
       "summary": "把 ComfyUI 太阳（TaiYang）提示词节点接进画布：七模式一键出词（女性/男性摄影等）",
       "description": "使用步骤：① 装节点包：把 ComfyUI-PromptSelector 解压到 ComfyUI/custom_nodes/，重启 ComfyUI。② 装插件：画布 → 插件市场 → 导入 zip → 启用。③ 打开：Ctrl+F5 刷新，双击画布选「太阳提示词」（或工具栏 ☀、Alt+Y、插件页面）。④ 出词：选模式 → 调参 → 抽一次，复制或用「落成文本」放回画布。\n\n节点包下载与说明见 https://taiyang-prompt.app.workbuddy.host/?sharecode=PBVYJ6HEMY 。\n\n七种提示词模式（整句词库 / Krea2 卡池 / 摄影搭配 / 穿搭预设 / 女性摄影 / 男性摄影 / 19+ 自选）做成画布卡片：卡面选模式一键出词，侧面板按分组调参。词库与成句规则全部走本机节点包，插件不含任何词表；支持深浅色自动跟随、多选折叠、单选下拉、权重滑块。\n\n免责声明：本插件仅提供提示词文本拼装与画布集成能力，不生成、不存储、不传播任何图像内容；使用者须自行确保使用场景与生成内容符合所在地区法律法规，严禁用于任何违法用途；因使用本插件及其生成内容所产生的一切后果，由使用者自行承担，与作者无关。",
       "categories": [
-        "画布",
-        "提示词",
-        "ComfyUI"
+        "文本",
+        "提示词"
       ],
       "tags": [
-        "画布",
-        "提示词",
         "ComfyUI"
-      ]
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "backfill"
     },
     {
       "id": "film-analyzer",
@@ -1307,7 +1333,18 @@
       "resources": [],
       "resourcesSource": "none",
       "summary": "视频卡右键拉片：自动切镜抽帧，输出八维视听语言分析报告。",
-      "description": "在视频画布上右键即可对视频拉片：按镜头切换点切分、抽帧、量画面（时长/景别/亮度/运动量），并结合逐镜描述输出景别、运镜、构图、光影、色彩、剪辑节奏、声音、叙事功能八个维度的分析与总评。支持跟随画布模型、发送画面帧给视觉模型、未观测项如实标注、报告与帧图落盘、一键复制与导出。"
+      "description": "在视频画布上右键即可对视频拉片：按镜头切换点切分、抽帧、量画面（时长/景别/亮度/运动量），并结合逐镜描述输出景别、运镜、构图、光影、色彩、剪辑节奏、声音、叙事功能八个维度的分析与总评。支持跟随画布模型、发送画面帧给视觉模型、未观测项如实标注、报告与帧图落盘、一键复制与导出。",
+      "categories": [
+        "视频",
+        "分析"
+      ],
+      "tags": [
+        "抽帧",
+        "拉片"
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "manual",
+      "categoryReview": "pending"
     },
     {
       "id": "tela-engine",
@@ -1344,7 +1381,17 @@
       "resources": [],
       "resourcesSource": "none",
       "summary": "独立 Tela 视频卡片：调用本机 tela MiniMax-H3 引擎出片，支持 INT4/INT8 底模与主 LoRA、附加 LoRA。",
-      "description": "在画布创建「Tela 视频」卡片，插件自己管理 tela 运行体（自动下载并解压官方 runtime）、项目目录和模型目录，直接拉起 tela.exe 生成本地视频，不依赖 Python 控制台。卡片内有依赖资源面板（运行体/基础组件/底模/LoRA 分组，缺失标红一键下载）、模型目录窗口、LoRA 自动扫描与中文标签；底模、主 LoRA、附加 LoRA 作为启动参数切换，步数/种子/分辨率/时长/提示词按次请求；支持首帧、尾帧、首尾帧与图片多参，成片在卡片内预览并自动生成视频节点。注意：需本机自行准备约 621MB 运行体与 11–21GB 的 INT4/INT8 底模、文本编码器、VAE、LoRA；插件默认不自动启用，需在插件管理里手动开启。"
+      "description": "在画布创建「Tela 视频」卡片，插件自己管理 tela 运行体（自动下载并解压官方 runtime）、项目目录和模型目录，直接拉起 tela.exe 生成本地视频，不依赖 Python 控制台。卡片内有依赖资源面板（运行体/基础组件/底模/LoRA 分组，缺失标红一键下载）、模型目录窗口、LoRA 自动扫描与中文标签；底模、主 LoRA、附加 LoRA 作为启动参数切换，步数/种子/分辨率/时长/提示词按次请求；支持首帧、尾帧、首尾帧与图片多参，成片在卡片内预览并自动生成视频节点。注意：需本机自行准备约 621MB 运行体与 11–21GB 的 INT4/INT8 底模、文本编码器、VAE、LoRA；插件默认不自动启用，需在插件管理里手动开启。",
+      "categories": [
+        "视频",
+        "生成"
+      ],
+      "tags": [
+        "本地引擎"
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "manual",
+      "categoryReview": "pending"
     },
     {
       "id": "workflow-yzjin",
@@ -1396,7 +1443,22 @@
         "h3_yzjin_node_kjnodes",
         "h3_yzjin_node_vhs"
       ],
-      "resourcesSource": "payload"
+      "resourcesSource": "payload",
+      "categories": [
+        "视频",
+        "生成"
+      ],
+      "tags": [
+        "H3",
+        "金鱼",
+        "打斗Lora",
+        "文生视频",
+        "首尾帧",
+        "多参"
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "auto",
+      "categoryReview": "pending"
     }
   ]
 }
