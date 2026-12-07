@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-07T04:50:25.368Z",
+  "updatedAt": "2026-12-07T04:51:00.968Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1306,6 +1306,43 @@
       "resourcesSource": "none",
       "summary": "视频卡右键拉片：自动切镜抽帧，输出八维视听语言分析报告。",
       "description": "在视频画布上右键即可对视频拉片：按镜头切换点切分、抽帧、量画面（时长/景别/亮度/运动量），并结合逐镜描述输出景别、运镜、构图、光影、色彩、剪辑节奏、声音、叙事功能八个维度的分析与总评。支持跟随画布模型、发送画面帧给视觉模型、未观测项如实标注、报告与帧图落盘、一键复制与导出。"
+    },
+    {
+      "id": "tela-engine",
+      "name": "Tela 本地 H3 视频",
+      "version": "0.4.8",
+      "kind": "feature",
+      "format": "package",
+      "url": "https://aka.doubaocdn.com/s/CPApRdEVu4",
+      "sha256": "5b97602e14a2ed3fd7f5df4ecf00bb18427b45f63c600f7fba89bb40303b6a94",
+      "author": {
+        "name": "安国雪",
+        "url": "https://www.wujiehuabu.com/#/plugins?q=tela-engine"
+      },
+      "homepage": "https://www.wujiehuabu.com/#/plugins?q=tela-engine",
+      "icon": "https://aka.doubaocdn.com/s/AU2XkrUOzp",
+      "engines": {
+        "canvas": ">=0.24",
+        "gateway": ">=0.24"
+      },
+      "permissions": {
+        "network": [
+          "gateway"
+        ],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "plugin"
+      },
+      "changelog": "0.4.8 · 依赖资源面板与运行体自动下载、模型目录窗口、LoRA 扫描与中文标签、旧版 tela 目录兼容、成片自动建节点",
+      "license": "MIT",
+      "trust": "community",
+      "featured": false,
+      "publishedAt": "2026-12-07T04:51:00.968Z",
+      "updatedAt": "2026-12-07T04:51:00.968Z",
+      "resources": [],
+      "resourcesSource": "none",
+      "summary": "独立 Tela 视频卡片：调用本机 tela MiniMax-H3 引擎出片，支持 INT4/INT8 底模与主 LoRA、附加 LoRA。",
+      "description": "在画布创建「Tela 视频」卡片，插件自己管理 tela 运行体（自动下载并解压官方 runtime）、项目目录和模型目录，直接拉起 tela.exe 生成本地视频，不依赖 Python 控制台。卡片内有依赖资源面板（运行体/基础组件/底模/LoRA 分组，缺失标红一键下载）、模型目录窗口、LoRA 自动扫描与中文标签；底模、主 LoRA、附加 LoRA 作为启动参数切换，步数/种子/分辨率/时长/提示词按次请求；支持首帧、尾帧、首尾帧与图片多参，成片在卡片内预览并自动生成视频节点。注意：需本机自行准备约 621MB 运行体与 11–21GB 的 INT4/INT8 底模、文本编码器、VAE、LoRA。"
     }
   ]
 }
