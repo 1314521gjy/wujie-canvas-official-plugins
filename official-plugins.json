@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-09T22:00:23.374Z",
+  "updatedAt": "2026-12-10T18:56:51.615Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -235,7 +235,7 @@
     {
       "id": "workflow-h3",
       "name": "H3 视频（工作流）",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "kind": "workflow",
       "summary": "生视频的基础模型及工作流",
       "description": "H3 视频工作流插件：携带正式视频（VDN/无 VDN）、Viggle Remake 与 HyperFlow 工作流，以及帧数、首尾帧、多参和参考加速等网关执行逻辑；极速草稿由独立插件提供。",
@@ -255,7 +255,7 @@
       ],
       "icon": "icons/workflow-h3.svg",
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3-1.0.3.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/workflow-h3-1.0.4.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -272,12 +272,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.3 · 修复 Viggle 视频编辑（pruned / Singularity）提示词不生效：补 NSFW 过滤节点并接回提示词\n1.0.2 · 修复 >8MiB 源视频上传后补帧/静音轨/画面归一被原片顶替（合成文件剥离 spoolPath）；补帧按实测帧数校验，不符显式 422 中文报错\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流与 H3/Viggle 执行链迁入插件卡；制备帧、swap-chain 与插帧路由随插件。",
+      "changelog": "1.0.4 · Mac 适配：prepare/videos 的 ffprobe 探测候选改为平台感知并始终加入裸名 ffprobe（PATH）；macOS/Linux 视频编辑、换人、长视频流程的源视频帧率/时长探测不再落空。Windows 行为不变。\n1.0.3 · 修复 Viggle 视频编辑（pruned / Singularity）提示词不生效：补 NSFW 过滤节点并接回提示词\n1.0.2 · 修复 >8MiB 源视频上传后补帧/静音轨/画面归一被原片顶替（合成文件剥离 spoolPath）；补帧按实测帧数校验，不符显式 422 中文报错\n1.0.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.0.0 · 工作流与 H3/Viggle 执行链迁入插件卡；制备帧、swap-chain 与插帧路由随插件。",
       "publishedAt": "2026-11-21T10:30:00.000Z",
-      "updatedAt": "2026-12-06T03:36:48.504Z",
+      "updatedAt": "2026-12-10T18:56:51.615Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-h3-1.0.3.zip",
-      "sha256": "2e2cee423eb4cc6f474d1ee9d319de65794865eee74dccf28ea894d68e5c65b0",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/workflow-h3-1.0.4.zip",
+      "sha256": "5a4b344a1f15e1f5bb174e948b3e9d35f3ad34763daff013eb6a2ab9028d6da7",
       "resources": [
         "h3",
         "viggle",
@@ -474,7 +474,7 @@
     {
       "id": "video-toolkit",
       "name": "视频便捷工具包",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "kind": "feature",
       "summary": "便捷的生视频工具栏，包括视频编辑能力，插帧，提取首尾帧或关键帧，多参生视频加速等功能的综合插件包。",
       "description": "视频便捷工具包把视频编辑、RIFE 插帧 2× 和视频超分注册到视频卡原有悬浮快捷栏的对应位置；首帧/尾帧/当前帧注册到视频卡右键菜单；多参生视频的参考加速由本插件注册，开关在设置→偏好设置的原有「参考加速」位置。顺序、图标、文案和触发方式与原版一致。",
@@ -494,7 +494,7 @@
         "参考加速"
       ],
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-1.2.5.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/video-toolkit-1.2.6.zip"
       ],
       "featured": false,
       "trust": "official",
@@ -511,12 +511,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.2.5 · 更新\n1.2.4 · 视频编辑最终生成改由插件自持（显式携带源视频与预览帧，不再依赖核心参考连线）；编辑按钮仅在有视频内容时显示；弹窗视频展示与提示词输入框修正\n1.2.3 · 更新\n1.2.2 · 视频编辑预览 int8 两文件（qwen2.1 turbo int8）\n1.2.1 · 客户端产物随包更新：偏好设置「参考加速」下方显示功能说明「多参生视频加速」（index.js 同源重建，包内无源码）。\n1.2.0 · 多参生视频参考加速迁入；开关放回设置→偏好设置原位置。\n1.1.1 · 恢复视频编辑弹窗；极速草稿拆分为独立插件。",
+      "changelog": "1.2.6 · Mac 适配：RIFE 插帧探测 ffprobe 的候选改为平台感知（Windows 用 ffprobe.exe，其余用 ffprobe），并始终加入裸名 ffprobe 走 PATH；macOS/Linux 不再因只认 .exe 而探测落空、退化到默认 24fps。Windows 行为不变。\n1.2.5 · 更新\n1.2.4 · 视频编辑最终生成改由插件自持（显式携带源视频与预览帧，不再依赖核心参考连线）；编辑按钮仅在有视频内容时显示；弹窗视频展示与提示词输入框修正\n1.2.3 · 更新\n1.2.2 · 视频编辑预览 int8 两文件（qwen2.1 turbo int8）\n1.2.1 · 客户端产物随包更新：偏好设置「参考加速」下方显示功能说明「多参生视频加速」（index.js 同源重建，包内无源码）。\n1.2.0 · 多参生视频参考加速迁入；开关放回设置→偏好设置原位置。\n1.1.1 · 恢复视频编辑弹窗；极速草稿拆分为独立插件。",
       "publishedAt": "2026-11-19T12:00:00.000Z",
-      "updatedAt": "2026-12-03T07:00:11.769Z",
+      "updatedAt": "2026-12-10T18:56:51.615Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/video-toolkit-1.2.5.zip",
-      "sha256": "765f2ddeec64a1c6569e6457eae35c5d82eb64d90b6511ac088e193e8d7a021a",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/video-toolkit-1.2.6.zip",
+      "sha256": "88e8f77aaa64be74cd01bd79b1c1da892c0e9a329898979e65a29dff4a52dd14",
       "resources": [
         "upscale",
         "h3",
@@ -781,7 +781,7 @@
     {
       "id": "model3d",
       "name": "3D 模型与场景",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "kind": "feature",
       "summary": "一键图片转3D场景",
       "description": "3D 场景插件：H3-Image 全景扩图 + Qwen 接缝修复。插件包含画布节点、工具条动作、设置页、资源检查页、侧栏与资源/工作流清单；模型权重通过资源中心按需安装。",
@@ -800,7 +800,7 @@
       ],
       "icon": "icons/model3d.svg",
       "mirrors": [
-        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/model3d-1.1.4.zip"
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/model3d-1.1.5.zip"
       ],
       "featured": true,
       "trust": "official",
@@ -817,12 +817,12 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.1.4 · 移除 3D 场景质量门：生成结果直接返回，质量由用户自行判断/重跑（人脸数量只记录不拦截）\n1.1.3 · 补 TaiYang 显存分块加载节点（随包内置，MIT）\n1.1.2 · 更新\n1.1.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.1.0 · 摘除重复界面：设置弹窗不再有「3D」页签、资源检查页/侧栏/Alt+3 命令一并移除（资源统一走资源中心）；3D 节点、工具条、工作流与资源包能力不变。\n1.0.0 · 官方 3D 场景插件；支持 H3-Image 全景 + Qwen 接缝。",
+      "changelog": "1.1.5 · Mac 适配：resolveScene3dPython 新增 ComfyUI venv（venv/.venv 的 bin 与 Scripts）候选，非 Windows 优先 python3（现代 macOS 常无裸 python），缺少 Python 的报错文案同步改为跨平台；Windows 行为不变。\n1.1.4 · 移除 3D 场景质量门：生成结果直接返回，质量由用户自行判断/重跑（人脸数量只记录不拦截）\n1.1.3 · 补 TaiYang 显存分块加载节点（随包内置，MIT）\n1.1.2 · 更新\n1.1.1 · 官方工作流过滤节点接入；E2E 实测包发版\n1.1.0 · 摘除重复界面：设置弹窗不再有「3D」页签、资源检查页/侧栏/Alt+3 命令一并移除（资源统一走资源中心）；3D 节点、工具条、工作流与资源包能力不变。\n1.0.0 · 官方 3D 场景插件；支持 H3-Image 全景 + Qwen 接缝。",
       "publishedAt": "2026-11-19T08:00:00.000Z",
-      "updatedAt": "2026-12-05T08:43:40.559Z",
+      "updatedAt": "2026-12-10T18:56:51.615Z",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/model3d-1.1.4.zip",
-      "sha256": "5f15cd82415ca1bdaad05c69d72af4090b6e8cc19a27ac6e90bcbe6e2309bff6",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/model3d-1.1.5.zip",
+      "sha256": "2bca7770c82854c7a0bbeef16998117a0a4a3c5002bde2311e01f690c9a7d5c0",
       "resources": [
         "image3d-scene",
         "h3-image",

@@ -7,6 +7,16 @@
 - 已下架（不在本仓）：video-pilot、model-pilot（源移入归档 `_deleted/`，维护仓对应提交删除）。
 - 不包含：任何核心源码（`comfyui-gateway/src`、`dist-core`、`tools`、`web/src`）、SDK/registry/template、基础模型家族声明（已并入核心）、`plugins/<id>` 源码目录。
 
+## Mac 适配修订（2026-12-11）
+
+为适配 macOS/Linux，重新打包以下 3 个插件（Windows 行为不变），产物 sha256 已同步至 official-plugins.json。下方表格仍为 2026-12-01 的原始快照，未随之更新。
+
+| id | 版本 | 产物 | sha256 | 改动 |
+|---|---|---|---|---|
+| video-toolkit | 1.2.6 | packages/video-toolkit-1.2.6.zip | 88e8f77aaa64be74cd01bd79b1c1da892c0e9a329898979e65a29dff4a52dd14 | 插帧 ffprobe 探测候选平台感知 + 裸名 PATH 兜底 |
+| workflow-h3 | 1.0.4 | packages/workflow-h3-1.0.4.zip | 5a4b344a1f15e1f5bb174e948b3e9d35f3ad34763daff013eb6a2ab9028d6da7 | prepare/videos ffprobe 探测候选平台感知 + 裸名 PATH 兜底 |
+| model3d | 1.1.5 | packages/model3d-1.1.5.zip | 2bca7770c82854c7a0bbeef16998117a0a4a3c5002bde2311e01f690c9a7d5c0 | resolveScene3dPython 支持 venv/python3；报错文案跨平台 |
+
 | id | 名称 | 版本 | 形态 | 产物 | sha256 | 来源（维护仓路径） |
 |---|---|---|---|---|---|---|
 | workflow-zimage | Z-Image Turbo（工作流） | 1.0.0 | package | packages/workflow-zimage-1.0.0.zip | 2819b4d03135b24a6d58fe50cf8e86b6935bddbd9b931f38c50b2e3d7f6eb6c7 | `plugins/canvas/workflow-zimage/` + `comfyui-gateway/plugins/workflow-zimage/` |
