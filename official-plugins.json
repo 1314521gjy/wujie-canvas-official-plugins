@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-10T22:00:10.520Z",
+  "updatedAt": "2026-12-11T10:00:18.271Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1213,11 +1213,11 @@
     {
       "id": "ui-toolkit",
       "name": "界面增强",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "kind": "feature",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/ui-toolkit-1.0.3.zip",
-      "sha256": "512b172229d7dd7c9e00703f54861979ff1fb2c2fe19e88787240872ba101ae3",
+      "url": "https://modelscope.cn/datasets/Duang0109/wujie-canvas-ui-toolkit/resolve/master/ui-toolkit-1.0.4.zip",
+      "sha256": "4a76fe767e84925cc8d8e0ca369f56d72c6ff0efbee6b727d2078e54256ccfc7",
       "author": {
         "name": "Duang",
         "url": "https://www.wujiehuabu.com/"
@@ -1233,25 +1233,24 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "补齐市场条目说明；代码与 1.0.2 一致（1.0.2 修复资产分组闪断：分组标题原地复用、宿主重渲染同帧补回）。",
+      "changelog": "修复宿主「图片对比」浮层打开时对齐工具条压在对比滑竿上的问题：对比期间工具条自动让位，关闭后恢复。",
       "license": "Apache-2.0",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-05T05:21:41.195Z",
-      "updatedAt": "2026-12-07T10:00:10.020Z",
+      "updatedAt": "2026-12-11T10:00:18.271Z",
       "resources": [],
       "resourcesSource": "none",
       "summary": "画布界面增强：资产分组、图片卡尺寸、拖动磁吸、多选对齐。",
       "description": "画布界面增强合集：资产分组整理（分组/折叠/搜索/批量移入）、图片卡尺寸切换（小/中/大）、拖动实时磁吸与对齐参考线、多选对齐与等距分布（可整组撤销）。",
       "categories": [
-        "画布效率",
-        "增强"
+        "画布效率"
       ],
       "tags": [
         "对齐"
       ],
       "taxonomyVersion": "2026-12-07.v1",
-      "categorySource": "backfill"
+      "categorySource": "payload"
     },
     {
       "id": "taiyang-prompt",
