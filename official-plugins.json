@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-14T14:53:54.739Z",
+  "updatedAt": "2026-12-15T03:56:44.592Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1453,6 +1453,54 @@
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "auto",
       "categoryReview": "auto"
+    },
+    {
+      "id": "asset-vault",
+      "name": "资产打包库",
+      "version": "1.1.0",
+      "kind": "feature",
+      "format": "package",
+      "url": "https://raw.githubusercontent.com/cwysy-jpg/asset-vault/939f4668c16b6e2374da4f56f75a21eec78540c1/asset-vault-workshop-v1.1.0.zip",
+      "sha256": "47f7017117c5c20529741174cb35075a8fc42ecf360a198304d478ad36fba01e",
+      "author": {
+        "name": "cwysy-jpg",
+        "url": "https://github.com/cwysy-jpg"
+      },
+      "homepage": "https://github.com/cwysy-jpg/asset-vault",
+      "icon": "https://raw.githubusercontent.com/cwysy-jpg/asset-vault/939f4668c16b6e2374da4f56f75a21eec78540c1/asset-vault-icon.svg",
+      "engines": {
+        "canvas": ">=0.24",
+        "gateway": ">=0.24"
+      },
+      "permissions": {
+        "network": [
+          "gateway"
+        ],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "plugin"
+      },
+      "changelog": "1.1.0 新增资产编辑与自动保存、分组和标签批量改名、悬停大图预览。侧栏按需加载，删除后保留滚动位置。",
+      "license": "MIT",
+      "trust": "community",
+      "featured": false,
+      "publishedAt": "2026-12-15T03:56:44.592Z",
+      "updatedAt": "2026-12-15T03:56:44.592Z",
+      "resources": [],
+      "resourcesSource": "none",
+      "summary": "两栏式「保存资产到库」弹窗与可复原资产库：自动抓取 ComfyUI 工作流/参数/提示词，嵌入 PNG 元数据并支持一键载入画布与复原工作流。",
+      "description": "增强版「保存资产到库」与可复原资产库插件：左侧展示图片/视频预览与尺寸/格式/体积（视频带时长角标与悬停播放），右侧支持基本信息与分组标签、ComfyUI 工作流打包并内嵌 PNG 元数据、自动提取采样参数/模型/LoRA（支持点击复制）、可编辑正反向提示词（自动抓取徽章），并支持一键载入画布及导入自由卡片复原工作流。支持全库标签改名与合并、单条编辑自动保存、悬停放大预览和侧栏按需加载。",
+      "categories": [
+        "画布效率"
+      ],
+      "tags": [
+        "资产管理",
+        "ComfyUI",
+        "元数据",
+        "标签管理"
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "payload"
     }
   ]
 }
