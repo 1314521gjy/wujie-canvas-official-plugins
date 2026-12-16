@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-16T16:00:54.587Z",
+  "updatedAt": "2026-12-16T16:02:50.180Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1505,11 +1505,11 @@
     {
       "id": "canvas-asset-organizer",
       "name": "画布资产管家",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kind": "feature",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/yzt123456YZT/wujie-canvas-plugins/resolve/master/packages/canvas-asset-organizer-1.0.0.zip",
-      "sha256": "e33222a00b8321f35b229987cf5850357d9c079b89c3ae1982a0a748efc70c2b",
+      "url": "https://modelscope.cn/datasets/yzt123456YZT/wujie-canvas-plugins/resolve/master/packages/canvas-asset-organizer-1.1.0.zip",
+      "sha256": "c9a6bd82386ae2c8c527a90c837c2655f3d1a56e1eadd85e7f5916b05b0d09ba",
       "author": {
         "name": "yzt123456YZT",
         "url": "https://modelscope.cn/profile/yzt123456YZT"
@@ -1525,16 +1525,16 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.0 · 首个版本：右键重命名（支持恢复原名）、置顶/取消置顶（顶部成组展示 + 分组标题）、多选底部「置顶所选 / 取消置顶」批量操作；列表与缩略图网格均生效；窄侧栏下底部栏为两行布局。",
+      "changelog": "1.1.0 · 新增鼠标左键长按拖动排序：按住资产约 0.4 秒出现橙色描边后上下拖动，实时换位、松手保存、刷新保留；支持列表与缩略图网格视图；置顶组内可调整置顶资产先后，普通资产不会误入置顶组；Esc 取消还原，拖到上下边缘自动滚动，短按点击行为不变；新增私有存储键 cao.order.v1。\n1.0.0 · 首个版本：右键重命名（支持恢复原名）、置顶/取消置顶（顶部成组展示 + 分组标题）、多选底部「置顶所选 / 取消置顶」批量操作；列表与缩略图网格均生效；窄侧栏下底部栏为两行布局。",
       "license": "MIT",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-16T16:00:54.587Z",
-      "updatedAt": "2026-12-16T16:00:54.587Z",
+      "updatedAt": "2026-12-16T16:02:50.180Z",
       "resources": [],
       "resourcesSource": "none",
-      "summary": "画布元素列表增强：右键重命名资产、置顶/取消置顶、恢复原名，支持多选批量置顶并在列表顶部成组展示。",
-      "description": "画布资产管家用于增强画布左侧「画布元素」列表：右键任意资产可重命名（写回节点标题，与画布原生重命名同一字段）、置顶/取消置顶、对改过名的资产一键恢复原名；置顶资产在列表最顶部成组展示并带「置顶」分组标题与橙色高亮条，按置顶先后排序。多选模式下底部新增「置顶所选」「取消置顶」按钮，可对勾选的多个资产批量操作。列表视图与缩略图网格视图均生效；置顶记录与原名表保存在插件私有存储中，刷新后仍保留；停用插件即完全回滚，不改动画布原生节点数据（仅重命名会写节点 title）。",
+      "summary": "画布元素列表增强：右键重命名资产、置顶/取消置顶、恢复原名、多选批量置顶；鼠标左键长按资产可上下拖动调整顺序，置顶资产在列表顶部成组展示。",
+      "description": "画布资产管家用于增强画布左侧「画布元素」列表：右键任意资产可重命名（写回节点标题，与画布原生重命名同一字段）、置顶/取消置顶、对改过名的资产一键恢复原名；置顶资产在列表最顶部成组展示并带「置顶」分组标题与橙色高亮条，按置顶先后排序。多选模式下底部新增「置顶所选」「取消置顶」按钮，可对勾选的多个资产批量操作。v1.1.0 新增长按拖动排序：鼠标左键按住资产约 0.4 秒不松手，出现橙色描边后上下拖动即可调整资产在列表中的位置，拖动中实时换位、松手自动保存，刷新后仍保留；支持列表视图与缩略图网格视图，置顶组内可单独调整置顶资产先后，普通资产只在普通区拖动不会误入置顶组；拖动中按 Esc 可取消还原，拖到列表上下边缘会自动滚动；短按点击行为与原来完全一致。顺序与置顶记录保存在插件私有存储中（cao.pins.v1 / cao.originals.v1 / cao.order.v1），列表排序只用 CSS order 做视觉排序，不改动 React 管理的 DOM 顺序；停用插件即完全回滚，不改动画布原生节点数据（仅重命名会写节点 title）。",
       "categories": [
         "画布效率",
         "增强"
@@ -1544,7 +1544,9 @@
         "重命名",
         "置顶",
         "右键菜单",
-        "列表增强"
+        "列表增强",
+        "长按拖动",
+        "拖动排序"
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "payload"
