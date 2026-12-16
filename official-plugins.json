@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-15T03:56:44.592Z",
+  "updatedAt": "2026-12-16T16:00:54.587Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1498,6 +1498,53 @@
         "ComfyUI",
         "元数据",
         "标签管理"
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "payload"
+    },
+    {
+      "id": "canvas-asset-organizer",
+      "name": "画布资产管家",
+      "version": "1.0.0",
+      "kind": "feature",
+      "format": "package",
+      "url": "https://modelscope.cn/datasets/yzt123456YZT/wujie-canvas-plugins/resolve/master/packages/canvas-asset-organizer-1.0.0.zip",
+      "sha256": "e33222a00b8321f35b229987cf5850357d9c079b89c3ae1982a0a748efc70c2b",
+      "author": {
+        "name": "yzt123456YZT",
+        "url": "https://modelscope.cn/profile/yzt123456YZT"
+      },
+      "homepage": "https://modelscope.cn/datasets/yzt123456YZT/wujie-canvas-plugins",
+      "icon": "https://modelscope.cn/datasets/yzt123456YZT/wujie-canvas-plugins/resolve/master/icons/canvas-asset-organizer.svg",
+      "engines": {
+        "canvas": ">=1.0.0"
+      },
+      "permissions": {
+        "network": [],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "none"
+      },
+      "changelog": "1.0.0 · 首个版本：右键重命名（支持恢复原名）、置顶/取消置顶（顶部成组展示 + 分组标题）、多选底部「置顶所选 / 取消置顶」批量操作；列表与缩略图网格均生效；窄侧栏下底部栏为两行布局。",
+      "license": "MIT",
+      "trust": "community",
+      "featured": false,
+      "publishedAt": "2026-12-16T16:00:54.587Z",
+      "updatedAt": "2026-12-16T16:00:54.587Z",
+      "resources": [],
+      "resourcesSource": "none",
+      "summary": "画布元素列表增强：右键重命名资产、置顶/取消置顶、恢复原名，支持多选批量置顶并在列表顶部成组展示。",
+      "description": "画布资产管家用于增强画布左侧「画布元素」列表：右键任意资产可重命名（写回节点标题，与画布原生重命名同一字段）、置顶/取消置顶、对改过名的资产一键恢复原名；置顶资产在列表最顶部成组展示并带「置顶」分组标题与橙色高亮条，按置顶先后排序。多选模式下底部新增「置顶所选」「取消置顶」按钮，可对勾选的多个资产批量操作。列表视图与缩略图网格视图均生效；置顶记录与原名表保存在插件私有存储中，刷新后仍保留；停用插件即完全回滚，不改动画布原生节点数据（仅重命名会写节点 title）。",
+      "categories": [
+        "画布效率",
+        "增强"
+      ],
+      "tags": [
+        "画布元素",
+        "重命名",
+        "置顶",
+        "右键菜单",
+        "列表增强"
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "payload"
