@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-17T04:25:31.318Z",
+  "updatedAt": "2026-12-17T12:06:12.721Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1604,6 +1604,56 @@
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "payload"
+    },
+    {
+      "id": "model-workbench",
+      "name": "3D 工作台",
+      "version": "0.1.0",
+      "kind": "feature",
+      "summary": "画布内 3D 工作台：通过 Tripo Studio API 生成与处理 3D 模型，内置 Sculta 本地建模与 AI 对话建模。",
+      "description": "3D 工作台插件：通过 API 连接 Tripo Studio 云端完成图片/文字/多视图生成 3D 模型、分割、重拓扑、UV、贴图、PBR、骨骼绑定、动作生成与重定向、智能低模、导入导出与积分查询；内置 Sculta 本地 WASM 程序化建模引擎与 AI 对话建模；自带 three.js GLB 视口与 3D 模型卡片（放入画布可拖拽、切换交互旋转）。无需本地 ComfyUI 模型资源。",
+      "author": {
+        "name": "无界工作台"
+      },
+      "license": "见插件清单与上游资源许可（含 GPL-3.0-or-later Sculta）",
+      "categories": [
+        "3D",
+        "生成"
+      ],
+      "tags": [
+        "API",
+        "3D 工作台",
+        "Tripo",
+        "Sculta",
+        "AI 建模"
+      ],
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/model-workbench-0.1.0.zip"
+      ],
+      "featured": false,
+      "trust": "official",
+      "api": true,
+      "engines": {
+        "canvas": ">=0.24",
+        "gateway": ">=0.24"
+      },
+      "permissions": {
+        "network": [
+          "gateway"
+        ],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "plugin"
+      },
+      "changelog": "0.1.0 · 首发：3D 工作台（Tripo Studio API + Sculta 本地建模 + 画布 3D 卡片 + AI 建模）",
+      "publishedAt": "2026-12-17T12:04:45.379Z",
+      "updatedAt": "2026-12-17T12:06:12.721Z",
+      "format": "package",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/model-workbench-0.1.0.zip",
+      "sha256": "7436e019968320f27531c89d0de635092d99efae2761b22c07b1f25d8ed26a26",
+      "resources": [],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "manual"
     }
   ]
 }
