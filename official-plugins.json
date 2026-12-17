@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-17T04:24:22.889Z",
+  "updatedAt": "2026-12-17T04:24:56.328Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1554,11 +1554,11 @@
     {
       "id": "vram-guardian",
       "name": "显存守护",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "kind": "feature",
       "format": "package",
-      "url": "https://modelscope.cn/datasets/yzt123456YZT/vram-guardian/resolve/master/packages/vram-guardian-1.5.0.zip",
-      "sha256": "245f83f7a7d5920e981c9210c41b3207e77527b6b11256d0ba6280426cfd9652",
+      "url": "https://modelscope.cn/datasets/yzt123456YZT/vram-guardian/resolve/master/packages/vram-guardian-1.5.1.zip",
+      "sha256": "2d17fcfd0d3decbbc9dd9a0195239e3ab97f92e75ad0e8e01ea235710f1a77d2",
       "author": {
         "name": "yzt123456YZT",
         "url": "https://modelscope.cn/profile/yzt123456YZT"
@@ -1577,16 +1577,16 @@
         "storage": "plugin",
         "fs": "read"
       },
-      "changelog": "1.5.0 · 新增一键启动 / 关闭本地 ComfyUI：设置页顶部与悬浮框展开面板均提供按钮；关闭需 3.5 秒内二次确认，任务运行 / 排队 / 强制暂停中不可关闭；启动自动探测 run_*.bat 或 venv python + main.py 后台拉起，就绪后自动恢复在线；启动日志写入网关数据目录 vram-guardian/comfy-launch.log。整体功能：显存 / 内存实时监控、强制暂停 / 继续、强制取消、空闲自动卸载、串行 / 显存感知并行、系统内存防 OOM、可固定悬浮胶囊。",
+      "changelog": "1.5.1 · 悬浮框边界适配：贴屏幕/浏览器边缘展开或收起时按真实尺寸自动夹回可视区，不再跑出屏幕外，收起按钮始终可点；窄窗口自动缩窄、高度超出可内部滚动；展开与拖动自动避让画布顶部栏、侧栏、底部工具条、原生显存状态条、AI 助手按钮等，不遮挡其它按键（固定与自由模式均生效，刷新恢复位置也自动校正）。保留 1.5.0 全部功能：一键启动/关闭本地 ComfyUI、显存/内存监控、强制暂停/继续、强制取消、空闲自动卸载、并行保护与防 OOM、可固定悬浮胶囊。",
       "license": "MIT",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-17T04:24:22.889Z",
-      "updatedAt": "2026-12-17T04:24:22.889Z",
+      "updatedAt": "2026-12-17T04:24:56.328Z",
       "resources": [],
       "resourcesSource": "none",
-      "summary": "统一管理画布本地模型的显存与系统内存：一键启动/关闭本地 ComfyUI，实时显示显存占用与生成步骤，支持空闲自动卸载、强制暂停/继续、强制取消、串行或显存感知并行，并提供可固定的画布悬浮胶囊。",
-      "description": "显存守护（vram-guardian）是一款客户端 + 网关混合插件，用于统一管理无界画布本地 ComfyUI 的显存生命周期：实时显示显存/内存占用与当前生成步骤；v1.5.0 起可直接在设置页顶部操作栏或画布悬浮框里一键启动 / 关闭本地 ComfyUI（关闭需 3.5 秒内二次确认；任务运行、排队或强制暂停中禁止关闭，避免误杀正在生成的任务；启动自动探测 ComfyUI 目录下的 run_nvidia_gpu.bat 等启动脚本，找不到时用 venv / python_embeded 的 python 执行 main.py，后台无窗口拉起，约 20–40 秒就绪后按钮自动变回「关闭 ComfyUI」）。此外支持自定义 ComfyUI 地址、强制暂停 / 继续（冻结进程最长 10 分钟自动恢复）、强制取消（中断当前任务并清空队列）、只中断当前任务、空闲自动卸载显存、换模型前自动清理旧模型、串行保护与显存/内存富余时的并行、系统内存低于阈值自动卸载防 OOM；悬浮胶囊可拖动、可固定，并可隐藏画布自带的显存状态条。停用插件不会删除任何模型或图片文件，设置保存在网关数据目录 vram-guardian/settings.json，升级不丢失。",
+      "summary": "统一管理画布本地模型的显存与系统内存：一键启动/关闭本地 ComfyUI，实时显示显存占用与生成步骤，支持空闲自动卸载、强制暂停/继续、强制取消、串行或显存感知并行，并提供贴边自动收回、不遮挡画布按键的可固定悬浮胶囊。",
+      "description": "显存守护（vram-guardian）是一款客户端 + 网关混合插件，用于统一管理无界画布本地 ComfyUI 的显存生命周期：实时显示显存/内存占用与当前生成步骤；可从设置页顶部操作栏或画布悬浮框一键启动 / 关闭本地 ComfyUI（关闭需 3.5 秒内二次确认，任务运行、排队或强制暂停中禁止关闭；启动自动探测 ComfyUI 目录下的 run_nvidia_gpu.bat 等启动脚本，找不到时用 venv / python_embeded 的 python 执行 main.py，后台无窗口拉起）；v1.5.1 起悬浮框在贴边展开、拖动、窗口缩放时都会自动夹回可视区，窄窗口自动缩窄并可滚动，并自动避让画布顶部栏、侧栏、底部工具条、原生显存状态条、AI 助手按钮等，不遮挡其它按键。此外支持自定义 ComfyUI 地址、强制暂停 / 继续（冻结进程最长 10 分钟自动恢复）、强制取消（中断当前任务并清空队列）、只中断当前任务、空闲自动卸载显存、换模型前自动清理旧模型、串行保护与显存/内存富余时的并行、系统内存低于阈值自动卸载防 OOM；悬浮胶囊可拖动、可固定，并可隐藏画布自带的显存状态条。停用插件不会删除任何模型或图片文件，设置保存在网关数据目录 vram-guardian/settings.json，升级不丢失。",
       "categories": [
         "画布效率",
         "增强"
@@ -1597,7 +1597,8 @@
         "显存管理",
         "强制暂停",
         "空闲卸载",
-        "悬浮胶囊"
+        "悬浮胶囊",
+        "悬浮框避让"
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "payload"
