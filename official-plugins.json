@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-17T04:24:56.328Z",
+  "updatedAt": "2026-12-17T04:25:31.318Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1457,17 +1457,17 @@
     {
       "id": "asset-vault",
       "name": "资产打包库",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "kind": "feature",
       "format": "package",
-      "url": "https://raw.githubusercontent.com/cwysy-jpg/asset-vault/939f4668c16b6e2374da4f56f75a21eec78540c1/asset-vault-workshop-v1.1.0.zip",
-      "sha256": "47f7017117c5c20529741174cb35075a8fc42ecf360a198304d478ad36fba01e",
+      "url": "https://raw.githubusercontent.com/cwysy-jpg/asset-vault/d8d7674146200baae8d47a80486cb55cc3307088/asset-vault-workshop-v1.2.0.zip",
+      "sha256": "9b548272898b374149e52ffa5db3fbc6725e838aafe182b7d1a1d0869a63f82d",
       "author": {
         "name": "cwysy-jpg",
         "url": "https://github.com/cwysy-jpg"
       },
       "homepage": "https://github.com/cwysy-jpg/asset-vault",
-      "icon": "https://raw.githubusercontent.com/cwysy-jpg/asset-vault/939f4668c16b6e2374da4f56f75a21eec78540c1/asset-vault-icon.svg",
+      "icon": "https://raw.githubusercontent.com/cwysy-jpg/asset-vault/d8d7674146200baae8d47a80486cb55cc3307088/asset-vault-icon.svg",
       "engines": {
         "canvas": ">=0.24",
         "gateway": ">=0.24"
@@ -1480,16 +1480,16 @@
         "storage": "plugin",
         "fs": "plugin"
       },
-      "changelog": "1.1.0 新增资产编辑与自动保存、分组和标签批量改名、悬停大图预览。侧栏按需加载，删除后保留滚动位置。",
+      "changelog": "1.2.0 · 新增卡片视图/纯图墙/全屏灯箱三态浏览：卡片去重为三行摘要（名称+分组 / 规格 / 模型·步数·CFG·Seed·采样器直出），支持排序、标签展开与虚拟滚动；纯图墙高密度缩略图，视频带时长角标、工作流带绿点；全屏灯箱支持键盘左右连看、底部胶片条、只读参数与完整正反向提示词抽屉（单击复制）、一键复原工作流或仅载入卡片；新增批量选择悬浮条：批量下载到「生成资产」（按图片/视频自动分类、重名自动加时间戳）、移动分组、加/减标签、按网格载入画布、批量删除；滚动条对齐画布面板。",
       "license": "MIT",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-15T03:56:44.592Z",
-      "updatedAt": "2026-12-15T03:56:44.592Z",
+      "updatedAt": "2026-12-17T04:25:31.318Z",
       "resources": [],
       "resourcesSource": "none",
-      "summary": "两栏式「保存资产到库」弹窗与可复原资产库：自动抓取 ComfyUI 工作流/参数/提示词，嵌入 PNG 元数据并支持一键载入画布与复原工作流。",
-      "description": "增强版「保存资产到库」与可复原资产库插件：左侧展示图片/视频预览与尺寸/格式/体积（视频带时长角标与悬停播放），右侧支持基本信息与分组标签、ComfyUI 工作流打包并内嵌 PNG 元数据、自动提取采样参数/模型/LoRA（支持点击复制）、可编辑正反向提示词（自动抓取徽章），并支持一键载入画布及导入自由卡片复原工作流。支持全库标签改名与合并、单条编辑自动保存、悬停放大预览和侧栏按需加载。",
+      "summary": "两栏式「保存资产到库」弹窗与可复原资产库：自动抓取 ComfyUI 工作流/参数/提示词，嵌入 PNG 元数据，支持卡片/纯图墙/全屏灯箱三态浏览、批量管理与一键复原工作流。",
+      "description": "增强版「保存资产到库」与可复原资产库插件：左侧展示图片/视频预览与尺寸/格式/体积（视频带时长角标与悬停播放），右侧支持基本信息与分组标签、ComfyUI 工作流打包并内嵌 PNG 元数据、自动提取采样参数/模型/LoRA（支持点击复制）、可编辑正反向提示词（自动抓取徽章），并支持一键载入画布及导入自由卡片复原工作流。支持全库标签改名与合并、单条编辑自动保存。资产库提供卡片视图、高密度纯图墙与全屏灯箱三种浏览方式：卡片三行摘要直出关键参数、支持最新保存/文件大小/名称排序与大列表虚拟滚动；灯箱内可键盘连看、查看完整正反向提示词与工作流 JSON 并一键复原工作流或载入卡片；批量选择后可批量下载到生成资产（按图片/视频分类、重名自动时间戳）、移动分组、加/减标签、按网格载入画布与批量删除。",
       "categories": [
         "画布效率"
       ],
@@ -1497,7 +1497,9 @@
         "资产管理",
         "ComfyUI",
         "元数据",
-        "标签管理"
+        "标签管理",
+        "批量管理",
+        "灯箱"
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "payload"
