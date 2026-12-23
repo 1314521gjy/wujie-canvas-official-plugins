@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-23T10:00:43.561Z",
+  "updatedAt": "2026-12-23T11:46:10.468Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1654,6 +1654,61 @@
       "resources": [],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "manual"
+    },
+    {
+      "id": "video-auto-key",
+      "name": "视频自动抠图",
+      "version": "1.0.4",
+      "kind": "feature",
+      "format": "package",
+      "url": "https://github.com/a958946359/video-auto-key/releases/download/v1.0.4/video-auto-key-1.0.4.zip",
+      "sha256": "e73352ea4736c26ab1092a856047db2472b29bed6af5f8d303fbb33f63762a47",
+      "author": {
+        "name": "灬麒麟",
+        "url": "https://github.com/a958946359"
+      },
+      "homepage": "https://github.com/a958946359/video-auto-key",
+      "icon": "https://github.com/a958946359/video-auto-key/blob/v1.0.4/icon.png?raw=true",
+      "engines": {
+        "canvas": ">=0.24",
+        "gateway": ">=0.24",
+        "comfyui": ">=0.47"
+      },
+      "permissions": {
+        "network": [
+          "gateway"
+        ],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "none"
+      },
+      "changelog": "1.0.4 · 新增手绘遮罩：遮罩画板可绘制保留区 keep_mask（强制不透明，保护与背景同色的主体部位）与清除区 garbage_mask（强制透明清除背景残留/杂物），支持画笔大小、橡皮擦、清空、重新编辑；整段视频共用静态遮罩",
+      "license": "MIT",
+      "trust": "community",
+      "featured": false,
+      "publishedAt": "2026-12-23T11:46:10.468Z",
+      "updatedAt": "2026-12-23T11:46:10.468Z",
+      "resources": [
+        "h3-transparent-video-satodive"
+      ],
+      "resourcesSource": "payload",
+      "summary": "给纯色背景视频一键抠图，输出带真 alpha 的透明 WebM；支持手绘保留区/清除区遮罩，可调背景色、抠像强度与边缘参数。",
+      "description": "在视频卡悬浮工具条新增「自动抠图」入口。点击后弹出参数窗口（源视频预览、背景类型：自动识别/绿幕/蓝幕/黑底/白底/自定义颜色、输出格式、抠像强度、去雾阈值、实心阈值、去溢色、帧间平滑、边缘解算及高级参数），确认后在画布右侧生成透明视频子卡并自动连线、显示进度。\n\n【手绘遮罩（Pro · 静态）】参数窗口内新增遮罩区块与画板：\n- 保留区 keep_mask：在画面上用绿色画笔涂抹需要强制不透明的区域（如与背景同色而容易被抠出破洞的主体部位）；\n- 清除区 garbage_mask：用红色画笔涂抹要强制透明的区域（如背景残留、杂物），其余区域保持不动；\n- 支持画笔大小调节、橡皮擦、清空、已绘遮罩重新编辑与清除；遮罩整段视频共用，以当前预览画面为底图绘制。\n- 网关将遮罩上传到 ComfyUI，经 LoadImage → ImageToMask(red) 接入 H3TransparentVideo_SatoDive 的 keep_mask / garbage_mask 可选输入。\n\n底层调用 ComfyUI 中的 SatoDive / Minimax-H3-Transparent-Video 节点（H3TransparentVideo_SatoDive，Pro 版），链路为 LoadVideo → H3 Transparent Video，默认输出 WebM VP9 alpha（也支持 ProRes 4444 .mov、RGBA PNG 序列、QuickTime Animation）。节点已通过插件资源卡声明，缺失时会提示到资源中心安装并重启 ComfyUI。\n\n使用前提：输入视频须为纯色/绿幕/浅色均匀背景，复杂场景先生成纯色底素材再抠图。无额外 Python 依赖，不需要下载模型。",
+      "categories": [
+        "视频",
+        "编辑"
+      ],
+      "tags": [
+        "H3",
+        "透明视频",
+        "抠图",
+        "绿幕",
+        "WebM",
+        "alpha",
+        "遮罩"
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "payload"
     }
   ]
 }
