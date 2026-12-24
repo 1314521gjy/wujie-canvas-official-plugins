@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-23T11:46:10.468Z",
+  "updatedAt": "2026-12-24T02:44:43.557Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1658,17 +1658,17 @@
     {
       "id": "video-auto-key",
       "name": "视频自动抠图",
-      "version": "1.0.4",
+      "version": "1.0.9",
       "kind": "feature",
       "format": "package",
-      "url": "https://github.com/a958946359/video-auto-key/releases/download/v1.0.4/video-auto-key-1.0.4.zip",
-      "sha256": "e73352ea4736c26ab1092a856047db2472b29bed6af5f8d303fbb33f63762a47",
+      "url": "https://www.modelscope.cn/datasets/a958946359/video-auto-key/resolve/master/video-auto-key-1.0.9.zip",
+      "sha256": "df911a7f8c9b286862fa9af80778dfc0e6f8fe1d8264848ecf8cc7f02e83c46e",
       "author": {
         "name": "灬麒麟",
         "url": "https://github.com/a958946359"
       },
       "homepage": "https://github.com/a958946359/video-auto-key",
-      "icon": "https://github.com/a958946359/video-auto-key/blob/v1.0.4/icon.png?raw=true",
+      "icon": "https://www.modelscope.cn/datasets/a958946359/video-auto-key/resolve/master/icon.png",
       "engines": {
         "canvas": ">=0.24",
         "gateway": ">=0.24",
@@ -1682,18 +1682,18 @@
         "storage": "plugin",
         "fs": "none"
       },
-      "changelog": "1.0.4 · 新增手绘遮罩：遮罩画板可绘制保留区 keep_mask（强制不透明，保护与背景同色的主体部位）与清除区 garbage_mask（强制透明清除背景残留/杂物），支持画笔大小、橡皮擦、清空、重新编辑；整段视频共用静态遮罩",
+      "changelog": "1.0.9 · 发行分发调整：版本升至 1.0.9，功能代码与 1.0.8 相同（含 MIT LICENSE、defaultEnabled=false）；官方投稿下载地址改为魔搭社区数据集镜像 https://www.modelscope.cn/datasets/a958946359/video-auto-key 。\n\n1.0.8 · 投稿合规与分发修正：新增 MIT LICENSE 文件并随发布包提供；defaultEnabled 改为 false，安装后由用户手动启用；功能与 1.0.7 相同。\n\n1.0.7 · 遮罩增强：保留区 keep_mask 支持封闭轮廓自动填充内部——画出封闭轮廓松开画笔立即在画板预览绿色补满内部，应用遮罩时生效；清除区 garbage_mask 支持封闭轮廓自动填充外部并清除——松开画笔立即预览红色填满轮廓外部、圈内保持透明保留，轮廓未闭合时只清除涂抹处；原始笔画与自动填充分开记录，继续涂改/橡皮擦不受影响；笔刷光标由十字改为对应颜色的圆形区域，直径随笔刷大小滑杆即时变化，橡皮擦为同色虚线圆圈。",
       "license": "MIT",
       "trust": "community",
       "featured": false,
       "publishedAt": "2026-12-23T11:46:10.468Z",
-      "updatedAt": "2026-12-23T11:46:10.468Z",
+      "updatedAt": "2026-12-24T02:44:43.557Z",
       "resources": [
         "h3-transparent-video-satodive"
       ],
       "resourcesSource": "payload",
       "summary": "给纯色背景视频一键抠图，输出带真 alpha 的透明 WebM；支持手绘保留区/清除区遮罩，可调背景色、抠像强度与边缘参数。",
-      "description": "在视频卡悬浮工具条新增「自动抠图」入口。点击后弹出参数窗口（源视频预览、背景类型：自动识别/绿幕/蓝幕/黑底/白底/自定义颜色、输出格式、抠像强度、去雾阈值、实心阈值、去溢色、帧间平滑、边缘解算及高级参数），确认后在画布右侧生成透明视频子卡并自动连线、显示进度。\n\n【手绘遮罩（Pro · 静态）】参数窗口内新增遮罩区块与画板：\n- 保留区 keep_mask：在画面上用绿色画笔涂抹需要强制不透明的区域（如与背景同色而容易被抠出破洞的主体部位）；\n- 清除区 garbage_mask：用红色画笔涂抹要强制透明的区域（如背景残留、杂物），其余区域保持不动；\n- 支持画笔大小调节、橡皮擦、清空、已绘遮罩重新编辑与清除；遮罩整段视频共用，以当前预览画面为底图绘制。\n- 网关将遮罩上传到 ComfyUI，经 LoadImage → ImageToMask(red) 接入 H3TransparentVideo_SatoDive 的 keep_mask / garbage_mask 可选输入。\n\n底层调用 ComfyUI 中的 SatoDive / Minimax-H3-Transparent-Video 节点（H3TransparentVideo_SatoDive，Pro 版），链路为 LoadVideo → H3 Transparent Video，默认输出 WebM VP9 alpha（也支持 ProRes 4444 .mov、RGBA PNG 序列、QuickTime Animation）。节点已通过插件资源卡声明，缺失时会提示到资源中心安装并重启 ComfyUI。\n\n使用前提：输入视频须为纯色/绿幕/浅色均匀背景，复杂场景先生成纯色底素材再抠图。无额外 Python 依赖，不需要下载模型。",
+      "description": "在视频卡悬浮工具条新增「自动抠图」入口。点击后弹出参数窗口（源视频预览、背景类型：自动识别/绿幕/蓝幕/黑底/白底/自定义颜色、输出格式、抠像强度、去雾阈值、实心阈值、去溢色、帧间平滑、边缘解算及高级参数），确认后在画布右侧生成透明视频子卡并自动连线、显示进度。\n\n【手绘遮罩（Pro · 静态）】参数窗口内新增遮罩区块与画板：\n- 保留区 keep_mask：在画面上用绿色画笔涂抹需要强制不透明的区域（如与背景同色而容易被抠出破洞的主体部位）；\n- 清除区 garbage_mask：用红色画笔涂抹要强制透明的区域（如背景残留、杂物），其余区域保持不动；\n- 支持画笔大小调节、橡皮擦、清空、已绘遮罩重新编辑与清除；遮罩整段视频共用，以当前预览画面为底图绘制。\n- 网关将遮罩上传到 ComfyUI，经 LoadImage → ImageToMask(red) 接入 H3TransparentVideo_SatoDive 的 keep_mask / garbage_mask 可选输入。\n\n底层调用 ComfyUI 中的 SatoDive / Minimax-H3-Transparent-Video 节点（H3TransparentVideo_SatoDive，Pro 版），链路为 LoadVideo → H3 Transparent Video，默认输出 WebM VP9 alpha（也支持 ProRes 4444 .mov、RGBA PNG 序列、QuickTime Animation）。节点已通过插件资源卡声明，缺失时会提示到资源中心安装并重启 ComfyUI。\n\n使用前提：输入视频须为纯色/绿幕/浅色均匀背景，复杂场景先生成纯色底素材再抠图。无额外 Python 依赖，不需要下载模型。\n\n【1.0.7 遮罩增强】保留遮罩 keep_mask 与清除遮罩 garbage_mask 支持封闭轮廓自动填充：在遮罩画板里用画笔画出封闭轮廓，松开画笔后立即在画板显示填充预览（保留区以半透明绿色补满内部；清除区以半透明红色填满轮廓外部并清除、圈内保持透明保留；轮廓未闭合时只清除涂抹处）。原始笔画与自动填充分开保存，继续绘制、橡皮擦或重新应用都不会污染原始笔画，点击「应用遮罩」时自动填充生效。笔刷光标由十字改为对应颜色的圆形范围预览：保留区半透明绿色圆圈、清除区半透明红色圆圈，直径按画布显示比例换算并随笔刷大小滑杆即时变化，橡皮擦状态为同色虚线圆圈。",
       "categories": [
         "视频",
         "编辑"
@@ -1705,7 +1705,8 @@
         "绿幕",
         "WebM",
         "alpha",
-        "遮罩"
+        "遮罩",
+        "笔刷"
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "payload"
