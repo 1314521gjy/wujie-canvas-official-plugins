@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-24T12:33:55.585Z",
+  "updatedAt": "2026-12-24T12:39:24.125Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1757,6 +1757,39 @@
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "payload"
+    },
+    {
+      "id": "online-api",
+      "name": "在线 API（生图 / 生视频）",
+      "version": "0.2.3",
+      "format": "package",
+      "kind": "mixed",
+      "trust": "official",
+      "url": "https://modelscope.cn/datasets/shensanshu/wujie-canvas-plugins/resolve/master/packages/online-api-0.2.3.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/1314521gjy/wujie-canvas-official-plugins/main/packages/online-api-0.2.3.zip"
+      ],
+      "sha256": "1537095f65fc9150a6ad99a5bd27c33b7771b3337ae93eb7781022824f24006c",
+      "engines": {
+        "canvas": ">=0.24",
+        "gateway": ">=0.24"
+      },
+      "permissions": {
+        "network": [
+          "gateway",
+          "api.klong.lat",
+          "zhiyingai.org"
+        ],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "none"
+      },
+      "author": {
+        "name": "无界工作台"
+      },
+      "changelog": "0.2.3 · 更新",
+      "publishedAt": "2026-12-24T12:39:24.125Z",
+      "updatedAt": "2026-12-24T12:39:24.125Z"
     }
   ]
 }
