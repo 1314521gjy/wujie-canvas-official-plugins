@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "无界官方插件仓库",
   "description": "由无界工作台维护的官方插件目录。只收录经过验证、可随画布版本更新的插件。",
-  "updatedAt": "2026-12-24T02:44:43.557Z",
+  "updatedAt": "2026-12-24T12:33:55.585Z",
   "submission": {
     "type": "pull_request",
     "url": "https://github.com/1314521gjy/wujie-canvas-plugin/compare?expand=1&template=plugin-submission.md",
@@ -1707,6 +1707,53 @@
         "alpha",
         "遮罩",
         "笔刷"
+      ],
+      "taxonomyVersion": "2026-12-07.v1",
+      "categorySource": "payload"
+    },
+    {
+      "id": "canvas-agent",
+      "name": "画布代理与同步",
+      "version": "2.1.3",
+      "kind": "feature",
+      "format": "package",
+      "url": "https://www.modelscope.cn/datasets/a958946359/wujie-canvas-agent-sync/resolve/master/canvas-agent-2.1.3.zip",
+      "sha256": "d9b7c94192b4ddab6a0ddd0f12dcb0c8c098e49f3fb5d3a8422dedeb8baa64e0",
+      "author": {
+        "name": "灬麒麟",
+        "url": "https://github.com/a958946359"
+      },
+      "homepage": "https://github.com/a958946359/wujie-canvas-agent-sync",
+      "icon": "https://www.modelscope.cn/datasets/a958946359/wujie-canvas-agent-sync/resolve/master/icon.png",
+      "engines": {
+        "canvas": ">=0.24",
+        "gateway": ">=0.24",
+        "comfyui": ">=0.47"
+      },
+      "permissions": {
+        "network": [
+          "gateway"
+        ],
+        "secrets": "none",
+        "storage": "plugin",
+        "fs": "plugin"
+      },
+      "changelog": "2.1.3 · 文档补丁（版本号不变）：插件安装卡片 description、投稿 summary 与 description 开头直接显示「安装/更新后请重启无界网关/工作台」；说明仅影响静态 ESM 模块热更新，不影响画布数据同步。README 与 Agent 手册明确说明 2.1.2 起运行时使用普通静态 ESM 导入，安装/更新插件后应重启一次无界网关/工作台，避免同一 Node 进程继续缓存旧的 tool-runtime/toolkit-adapters 代码；仅影响插件代码热更新，不影响画布快照、节点、素材同步与持久化。运行代码与 2.1.2 相同（无动态导入/eval/new Function）。2.1.2 · 市场安全扫描合规修复：gateway/index.js 改为普通静态 ESM import 加载 ./tool-runtime.js，gateway/tool-runtime.js 改为普通静态 ESM import 加载 ./toolkit-adapters.js，移除两处带时间戳的 import() 动态导入；新增静态 ESM 导入回归测试。工具行为与 2.1.1 相同。2.1.1 · 文档一致性修订：Agent 工具手册版本基线对齐安装包；README 权限声明准确列出 16 条既有静态检查 WARNING（14 条浏览器存储 + 2 条可选 ffmpeg/ffprobe 路径环境变量读取），运行逻辑与 2.1.0 相同。2.1.0 · 工具接口与可靠性优化：ffprobe 支持 WUJIE_FFPROBE 覆盖、WUJIE_FFMPEG 同目录自动发现和 PATH 回退；全部 15 个工具提供 outputSchema；新增工具参数/输出/ffprobe 契约测试；文档写明协议同意头发现流程与已交付任务2小时保留策略。2.0.9 · 外部 Agent 接口增强：GET /api/plugins/canvas-agent/tools 返回每个工具的完整 parameters JSON Schema、可用时的 outputSchema 及顶层 guidance；新增 docs/AGENT_TOOLS.md（同步到魔搭数据集），并在生图/编辑/视频 schema 中显式声明最多 10 项的顶层 loras 栈。DSH 侧继续使用静态短描述与共享 guidance，不增加每次调用的开销。2.0.8 · 文档清理：面向用户与 Agent 的说明不再列举当前不可用的旧视频超分模型，仅说明只接受网关实际注册为 upscale 类的工作流；运行行为与 2.0.7 相同。2.0.7 · 修正 wujie_video_upscale 的模型说明，仅声明网关实际支持的视频超分工作流（默认 video-seedvr2-upscale，或网关注册为 upscale 类的模型如 video-relayvsr-2x）。2.0.6 · 新增后台视频任务看门狗：waitSeconds:0 或等待超时的异步视频任务由网关继续跟踪、回写进度与结果，支持心跳交接、插件重载恢复、后端任务失联/超时/连续异常收尾与重工具并发上限。2.0.4 · 新增 LoRA 列表、图片超分、四视图、图片旋转/裁切/缩放/切分、视频插帧、视频超分、视频截帧、视频参考网格工具。2.0.2 · 合并画布代理执行器与跨浏览器画布双向同步，保留旧 canvas-sync 路由兼容。",
+      "license": "MIT",
+      "trust": "community",
+      "featured": false,
+      "publishedAt": "2026-12-24T12:33:55.585Z",
+      "updatedAt": "2026-12-24T12:33:55.585Z",
+      "resources": [],
+      "resourcesSource": "none",
+      "summary": "【更新后请重启网关/工作台】为无界画布提供持久化代理任务队列、15 个工具与跨浏览器画布双向同步。",
+      "description": "【安装或更新后请重启一次无界网关/工作台】画布代理与同步（canvas-agent）是面向无界画布（Infinite Canvas）的第三方功能插件，提供三类能力：1）画布代理执行器：把生图、图片编辑、视频任务写入持久化队列，画布页面内创建 loading 节点、更新进度并就地替换为结果，自动建立参考素材连线；画布未打开时任务保留。2）15 个 wujie_* 工具网关：包括模型列表与参数查询、Z-Image 文生图、Qwen 图片编辑、H3 视频生成、视频状态与取消、LoRA 列表与生成参数叠加、图片超分、四视图、图片旋转/裁切/缩放/切分、视频插帧、超分、截帧与参考网格等。3）跨浏览器画布双向同步：不同浏览器通过本机网关共享快照与 Blob 素材库，双向同步项目、节点、连线及图片/视频素材。插件还提供后台视频任务看门狗、失联/超时收尾和并发保护。生图、编辑、视频及超分等模型能力由本机无界工作台网关和 ComfyUI 工作流执行；本地图片变换、视频截帧与参考网格工具可选依赖运行环境中的 ffmpeg/ffprobe，缺失时仅对应工具提示错误，其余功能不受影响。插件不内置模型权重，不包含 API Key/token，不访问外部网络，不打包无界画布前端、ComfyUI 或用户数据。视频超分通过网关/Agent API 提供，画布当前“放大”点击界面只展示图片工作流；各工作流是否可用以本机网关实际注册为准。",
+      "categories": [
+        "画布效率"
+      ],
+      "tags": [
+        "画布代理",
+        "双向同步"
       ],
       "taxonomyVersion": "2026-12-07.v1",
       "categorySource": "payload"
